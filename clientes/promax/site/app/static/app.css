@@ -489,3 +489,11 @@ footer p{margin:8px 0 0}
 
 .legal-card a{color:var(--green2);text-decoration:none;font-weight:700}
 .legal-body h2[id]{scroll-margin-top:80px}
+
+.faq-page{margin-top:8px}
+.faq-page a,.faq a{color:var(--green2);font-weight:700}
+.faq-more{margin:16px 0 0;text-align:center}
+.faq-more a{color:var(--green2);font-weight:700;text-decoration:none}
+.faq-more a:hover{color:#fff}
+.faq-links{margin:22px 0 0;color:var(--muted);font-size:14px;text-align:center}
+.faq-links a{color:var(--green2);font-weight:700}
