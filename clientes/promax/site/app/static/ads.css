@@ -31,10 +31,9 @@
 .ads-back-inline{padding:0}
 
 .ads-filtros{
-  position:sticky;top:55px;z-index:20;
-  padding:14px 0 12px;
+  position:static;
+  padding:12px 0 10px;
   background:rgba(9,13,22,.92);
-  backdrop-filter:blur(16px);
   border-bottom:1px solid var(--line);
 }
 .ads-filtro-label{
@@ -198,6 +197,11 @@
 @media (min-width:760px){
   .ads-hero{padding:40px 0 12px}
   .ads-zip{width:auto;min-width:280px}
+  .ads-filtros{
+    position:sticky;top:65px;z-index:20;
+    backdrop-filter:blur(16px);
+    padding:14px 0 12px;
+  }
   .ads-grid{grid-template-columns:repeat(2,1fr);align-items:start}
   .ads-acoes{grid-template-columns:1fr 1fr}
   .ads-lightbox-meta{grid-template-columns:1fr auto;align-items:center}
