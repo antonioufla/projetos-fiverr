@@ -37,7 +37,23 @@
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
       "task_id": "f0fa8c0205db59c120b06098b76e3831",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Cinema em casa / noite de filme",
+      "texto_principal": "Noite de filme sem sair de casa? 🍿\nNo Promax Stream você assiste à sua série favorita no conforto do sofá, com TV ao vivo, filmes, séries e esportes num só app.\nFunciona na Smart TV, TV Box, celular e computador.\nPeça agora seu teste grátis de 4 horas, na hora, sem cartão de crédito. É só chamar no WhatsApp! 👇",
+      "titulo_anuncio": "Teste grátis 4h sem cartão",
+      "descricao_anuncio": "Cinema em casa num só app",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-01 (cinema em casa) e quero meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-01%20%28cinema%20em%20casa%29%20e%20quero%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-01 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"cinema em casa / noite de filme\": não transforme em anúncio de preço ou de esportes. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-02",
@@ -58,7 +74,23 @@
       "cta": "QUERO MEU TESTE GRÁTIS DE 4H",
       "modelo_api": "nano-banana-pro",
       "task_id": "10b2416460c037ca279291a56f68e1e2",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Economia: chega de pagar vários apps",
+      "texto_principal": "Chega de pagar vários apps separados! 😩\nCom o Promax Stream você troca vários apps por um só e reúne TV ao vivo, filmes, séries e esportes.\nA partir de R$ 9,90/mês no plano anual, com pagamento 100% Pix e sem fidelidade.\nQuanto mais meses, maior o desconto. Quero meu teste grátis de 4 horas? Chame no WhatsApp! 👇",
+      "titulo_anuncio": "Troque vários apps por um só",
+      "descricao_anuncio": "A partir de R$ 9,90/mês no plano anual",
+      "cta_meta": "Saiba mais",
+      "objetivo_campanha": "Tráfego — Landing Page",
+      "destino": "https://promax.viralmedia.vip",
+      "mensagem_whatsapp": "",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Tráfego — Landing Page\" e URL de destino https://promax.viralmedia.vip.",
+        "2. No anúncio, envie a peça IMG-02 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Saiba mais\".",
+        "4. Adicione UTM na URL, se usar rastreamento (ex.: ?utm_source=meta&utm_content=img-02), sem mudar a página de destino.",
+        "5. Mantenha o ângulo \"economia / chega de pagar vários apps\". A comparação deve ser genérica (\"vários apps\", \"várias assinaturas caras\"), sem citar nomes. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-03",
@@ -78,7 +110,23 @@
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
       "task_id": "5f9fe604fb3161cb279858fddee520a5",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Tudo em um só app, na Smart TV e no celular",
+      "texto_principal": "TV ao vivo, filmes, séries e esportes: tudo em um só app. 📺\nNo Promax Stream você encontra tudo isso na sua Smart TV e no seu celular, sem precisar ficar pulando de aplicativo em aplicativo.\nA partir de R$ 9,90/mês no plano anual, 100% Pix e sem fidelidade.\nVeja como funciona e comece pelo teste grátis de 4 horas. 👇",
+      "titulo_anuncio": "Tudo em um só app",
+      "descricao_anuncio": "Na sua Smart TV e no seu celular",
+      "cta_meta": "Saiba mais",
+      "objetivo_campanha": "Tráfego — Landing Page",
+      "destino": "https://promax.viralmedia.vip",
+      "mensagem_whatsapp": "",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Tráfego — Landing Page\" e URL de destino https://promax.viralmedia.vip.",
+        "2. No anúncio, envie a peça IMG-03 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Saiba mais\".",
+        "4. Adicione UTM na URL, se usar rastreamento (ex.: ?utm_source=meta&utm_content=img-03), sem mudar a página de destino.",
+        "5. Mantenha o ângulo \"tudo em um só app / Smart TV e celular\". Não acrescente relação de canais nem nomes de conteúdos específicos. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-04",
@@ -98,7 +146,23 @@
       "cta": "TESTAR GRÁTIS POR 4H",
       "modelo_api": "nano-banana-pro",
       "task_id": "e802971f1764fb1cafa0e5feb30599f3",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Multitelas: TV, celular e tablet",
+      "texto_principal": "Comece na TV da sala e continue no celular. 📲\nO Promax Stream é o mesmo app na TV, no celular, no tablet e no computador: cada um da família assiste do seu jeito.\nSem cartão de crédito e sem fidelidade.\nTeste grátis por 4 horas, liberado na hora pelo WhatsApp. Chame agora! 👇",
+      "titulo_anuncio": "Na TV, no celular ou no tablet",
+      "descricao_anuncio": "Teste grátis 4h, sem cartão",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-04 (TV, celular e tablet) e quero testar o Promax Stream grátis por 4 horas.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-04%20%28TV%2C%20celular%20e%20tablet%29%20e%20quero%20testar%20o%20Promax%20Stream%20gr%C3%A1tis%20por%204%20horas.",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-04 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"multitelas\". Se citar aparelhos, use apenas Smart TV, TV Box, celular, tablet e computador. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-05",
@@ -118,7 +182,23 @@
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
       "task_id": "c6a814552bc683e210b0046cf79cf457",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Noite de jogo com os amigos / esportes ao vivo",
+      "texto_principal": "Dia de jogo é melhor em casa, com a galera! ⚽\nNo Promax Stream você acompanha esportes ao vivo na sala de casa, além de TV ao vivo, filmes e séries, tudo num só app.\nSem cartão de crédito e sem fidelidade.\nTeste grátis por 4 horas no WhatsApp e veja o próximo jogo na sua TV! 👇",
+      "titulo_anuncio": "Seu jogo ao vivo na sala de casa",
+      "descricao_anuncio": "Esportes, filmes e séries num só app",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-05 (jogo ao vivo) e quero meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-05%20%28jogo%20ao%20vivo%29%20e%20quero%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-05 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"esportes / noite de jogo\". Não cite times, campeonatos, canais esportivos nem use logos de clubes. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-06",
@@ -140,7 +220,23 @@
       "cta": "COMEÇAR COM TESTE GRÁTIS DE 4H",
       "modelo_api": "nano-banana-pro",
       "task_id": "1a0b8a0323a647643a81f415425c19c8",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Planos lado a lado",
+      "texto_principal": "Planos para todos os bolsos. Quanto mais meses, maior o desconto! 💚\n✅ Anual (12 meses) — Mais escolhido · 50% OFF: R$ 9,90/mês (R$ 118,80 no Pix)\n✅ Semestral (6 meses · 25% OFF): R$ 14,90/mês (R$ 89,40 no Pix)\n✅ Mensal: R$ 19,90/mês, no Pix, sem fidelidade\nPagamento 100% Pix, sem cartão de crédito. Veja os planos e comece com o teste grátis de 4 horas. 👇",
+      "titulo_anuncio": "Planos a partir de R$ 9,90/mês",
+      "descricao_anuncio": "100% Pix, sem cartão e sem fidelidade",
+      "cta_meta": "Saiba mais",
+      "objetivo_campanha": "Tráfego — Landing Page",
+      "destino": "https://promax.viralmedia.vip",
+      "mensagem_whatsapp": "",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Tráfego — Landing Page\" e URL de destino https://promax.viralmedia.vip.",
+        "2. No anúncio, envie a peça IMG-06 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Saiba mais\".",
+        "4. Adicione UTM na URL, se usar rastreamento (ex.: ?utm_source=meta&utm_content=img-06), sem mudar a página de destino.",
+        "5. Mantenha o ângulo \"comparação de planos\". Se editar o texto, confira os três planos com os valores exatos: Anual R$ 9,90/mês (R$ 118,80), Semestral R$ 14,90/mês (R$ 89,40), Mensal R$ 19,90/mês. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-07",
@@ -161,7 +257,23 @@
       "cta": "PEDIR TESTE NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
       "task_id": "253a3fc7e5dbeda813207c6a095601ba",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Teste grátis de 4 horas na hora",
+      "texto_principal": "Quer ver funcionando antes de assinar? ⏱️\nPeça seu teste grátis de 4 horas do Promax Stream: liberação na hora, sem cartão de crédito, sem fidelidade e sem burocracia.\nVocê testa na sua TV ou no celular e só decide depois.\nÉ só chamar no WhatsApp e pedir o seu teste! 👇",
+      "titulo_anuncio": "Teste grátis de 4 horas na hora",
+      "descricao_anuncio": "Sem cartão, sem fidelidade, sem burocracia",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-07 e quero pedir meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-07%20e%20quero%20pedir%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-07 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"teste grátis de 4 horas na hora\". O teste é sempre de 4 horas, nunca \"grátis\" sem prazo. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-08",
@@ -183,7 +295,23 @@
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
       "task_id": "d31e2be4d70c5e3727a8cbbe2ddac174",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Oferta: R$ 9,90/mês no plano anual",
+      "texto_principal": "Entretenimento completo por R$ 9,90/mês no plano anual. 💚\nSão 12 meses por R$ 118,80 no Pix: você economiza R$ 120 em relação ao plano mensal.\nTV ao vivo, filmes, séries e esportes num só app, sem cartão de crédito e sem fidelidade.\nComece pelo teste grátis de 4 horas no WhatsApp! 👇",
+      "titulo_anuncio": "R$ 9,90/mês no plano anual",
+      "descricao_anuncio": "12 meses por R$ 118,80 no Pix",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-08 (plano anual R$ 9,90/mês) e quero meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-08%20%28plano%20anual%20R%24%209%2C90%2Fm%C3%AAs%29%20e%20quero%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-08 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"oferta anual R$ 9,90/mês\". A única economia em reais permitida é R$ 120 em relação ao plano mensal; não use outros valores de economia. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-09",
@@ -204,7 +332,23 @@
       "cta": "QUERO TESTAR AGORA",
       "modelo_api": "nano-banana-pro",
       "task_id": "c268867840773e559a22dc908369c746",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Remarketing: sem fidelidade, sem cartão, sem burocracia",
+      "texto_principal": "Ainda com dúvida? Então veja isto:\nNo Promax Stream não tem fidelidade, não pede cartão de crédito e não tem burocracia. O pagamento é 100% Pix.\nE você pode testar grátis por 4 horas antes de decidir, com liberação na hora.\nFale com a gente no WhatsApp e tire suas dúvidas! 👇",
+      "titulo_anuncio": "Sem fidelidade. Sem cartão.",
+      "descricao_anuncio": "Teste grátis 4h antes de decidir",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-09 e ainda tenho dúvidas. Quero testar o Promax Stream grátis por 4 horas.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-09%20e%20ainda%20tenho%20d%C3%BAvidas.%20Quero%20testar%20o%20Promax%20Stream%20gr%C3%A1tis%20por%204%20horas.",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-09 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"quebra de objeção\" para quem já conhece a marca (remarketing: público que visitou o site, assistiu aos vídeos ou interagiu). Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-10",
@@ -226,7 +370,23 @@
       "cta": "CHAMAR NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
       "task_id": "7943b51733f369b74094ab6cd63882d1",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Remarketing: como funciona o teste em 3 passos",
+      "texto_principal": "Testar o Promax Stream é fácil, em 3 passos:\n1️⃣ Chame no WhatsApp\n2️⃣ Receba a liberação na hora\n3️⃣ Teste na sua TV ou no celular por 4 horas grátis\nSem cartão de crédito, 100% Pix e sem fidelidade.\nToque no botão e comece pelo passo 1! 👇",
+      "titulo_anuncio": "Teste em 3 passos pelo WhatsApp",
+      "descricao_anuncio": "4 horas grátis, liberação na hora",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-10 (teste em 3 passos) e quero começar meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-10%20%28teste%20em%203%20passos%29%20e%20quero%20come%C3%A7ar%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Feed Instagram e Facebook (4:5)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-10 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha os 3 passos na mesma ordem da arte (WhatsApp → liberação na hora → testar na TV ou no celular). Use público de remarketing. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-11",
@@ -246,7 +406,23 @@
       "cta": "TESTE GRÁTIS DE 4H",
       "modelo_api": "nano-banana-pro",
       "task_id": "7e29f754c715253ade96471f457c8f99",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Sua série, no seu sofá",
+      "texto_principal": "Chegou em casa, pegou o cobertor e deu play. 🛋️\nSua série favorita te espera no sofá, junto com filmes, TV ao vivo e esportes, tudo no Promax Stream.\nTeste grátis de 4 horas, na hora, sem cartão de crédito.\nToque e peça o seu pelo WhatsApp! 👇",
+      "titulo_anuncio": "Sua série favorita te espera",
+      "descricao_anuncio": "Teste grátis 4h no WhatsApp",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-11 (série no sofá) e quero meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-11%20%28s%C3%A9rie%20no%20sof%C3%A1%29%20e%20quero%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-11 (Reels, Stories e Status WhatsApp (9:16)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"sua série, no seu sofá\". Em 9:16, confira se topo e rodapé da arte continuam livres nas prévias de Stories e Reels. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-12",
@@ -266,7 +442,23 @@
       "cta": "TESTAR GRÁTIS POR 4H",
       "modelo_api": "nano-banana-pro",
       "task_id": "9a2d8382875c7ea8f9400421559e4924",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Família reunida no fim de semana",
+      "texto_principal": "Fim de semana combina com filme em família! 👨‍👩‍👧\nNo Promax Stream tem filmes, séries, TV ao vivo, esportes e programação infantil para todas as idades, num só app, na TV e no celular.\nSem cartão de crédito e sem fidelidade.\nTeste grátis por 4 horas: chame no WhatsApp! 👇",
+      "titulo_anuncio": "Fim de semana de filme em família",
+      "descricao_anuncio": "Para todas as idades, num só app",
+      "cta_meta": "Saiba mais",
+      "objetivo_campanha": "Tráfego — Landing Page",
+      "destino": "https://promax.viralmedia.vip",
+      "mensagem_whatsapp": "",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Tráfego — Landing Page\" e URL de destino https://promax.viralmedia.vip.",
+        "2. No anúncio, envie a peça IMG-12 (Reels, Stories e Status WhatsApp (9:16)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Saiba mais\".",
+        "4. Adicione UTM na URL, se usar rastreamento (ex.: ?utm_source=meta&utm_content=img-12), sem mudar a página de destino.",
+        "5. Mantenha o ângulo \"família reunida\". Em 9:16, confira se topo e rodapé da arte continuam livres nas prévias de Stories e Reels. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-13",
@@ -286,7 +478,23 @@
       "cta": "PEDIR NO WHATSAPP AGORA",
       "modelo_api": "nano-banana-pro",
       "task_id": "33f009f9879096d6506c42dbb2eaf987",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Teste 4h sem cartão",
+      "texto_principal": "4 horas grátis para testar na sua TV. ⏱️\nO teste do Promax Stream é liberado na hora pelo WhatsApp, sem cartão de crédito.\nPagamento 100% Pix e sem fidelidade.\nToque no botão e peça agora o seu teste! 👇",
+      "titulo_anuncio": "4 horas grátis para testar na TV",
+      "descricao_anuncio": "Liberação na hora · 100% Pix",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-13 e quero testar o Promax Stream grátis por 4 horas na minha TV.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-13%20e%20quero%20testar%20o%20Promax%20Stream%20gr%C3%A1tis%20por%204%20horas%20na%20minha%20TV.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-13 (Reels, Stories e Status WhatsApp (9:16)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"teste 4h sem cartão\". Em 9:16, confira se topo e rodapé da arte continuam livres nas prévias. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-14",
@@ -307,7 +515,23 @@
       "cta": "QUERO MEU TESTE GRÁTIS DE 4H",
       "modelo_api": "nano-banana-pro",
       "task_id": "4b4a9dd7f1dda5305d47335735e7b12e",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Pix: simples e sem cartão",
+      "texto_principal": "Pagou no Pix, é só dar o play. 💚\nPagamento simples, 100% Pix e sem cartão de crédito.\nPlano anual do Promax Stream por R$ 118,80, que equivale a R$ 9,90/mês. Sem fidelidade.\nComece pelo teste grátis de 4 horas: chame no WhatsApp! 👇",
+      "titulo_anuncio": "Pagou no Pix, é só dar o play",
+      "descricao_anuncio": "Anual R$ 118,80 · R$ 9,90/mês",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-14 (pagamento no Pix) e quero meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-14%20%28pagamento%20no%20Pix%29%20e%20quero%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-14 (Reels, Stories e Status WhatsApp (9:16)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"Pix: simples e sem cartão\". Não mencione cartão como forma de pagamento aceita, boleto ou parcelamento. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "IMG-15",
@@ -328,7 +552,23 @@
       "cta": "LIBERAR MEU TESTE AGORA",
       "modelo_api": "nano-banana-pro",
       "task_id": "11f3a5ef19a90dab251b629cf5957785",
-      "creditos": 18
+      "creditos": 18,
+      "angulo": "Remarketing: ainda dá tempo de testar",
+      "texto_principal": "Viu o Promax Stream e ainda não testou? 😉\nSeu teste grátis de 4 horas está esperando: chame no WhatsApp e receba a liberação na hora.\nSem cartão de crédito e sem fidelidade. Depois, planos a partir de R$ 9,90/mês no plano anual.\nToque no botão e libere seu teste agora! 👇",
+      "titulo_anuncio": "Seu teste grátis está esperando",
+      "descricao_anuncio": "Liberação na hora pelo WhatsApp",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-15 e quero liberar agora meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-15%20e%20quero%20liberar%20agora%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça IMG-15 (Reels, Stories e Status WhatsApp (9:16)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"ainda dá tempo de testar\" (remarketing para quem já viu a marca, mas não pediu o teste). Em 9:16, confira topo e rodapé livres. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "VID-01",
@@ -345,7 +585,23 @@
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "veo-3-1 (veo3_lite)",
       "task_id": "55f103c921ad236e871317559ec500af",
-      "creditos": 35
+      "creditos": 35,
+      "angulo": "UGC: filmes e séries sem sair de casa / cansou de vários apps",
+      "texto_principal": "Cansou de pagar vários apps? 😅\nNo Promax Stream você assiste a filmes e séries sem sair de casa, com TV ao vivo e esportes num só app.\nA partir de R$ 9,90/mês no plano anual, sem cartão de crédito.\nTeste grátis por 4 horas: chame no WhatsApp! 👇",
+      "titulo_anuncio": "Filmes e séries sem sair de casa",
+      "descricao_anuncio": "Teste grátis 4h no WhatsApp",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o vídeo VID-01 e quero meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20v%C3%ADdeo%20VID-01%20e%20quero%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça VID-01 (Reels, Stories e Status WhatsApp (9:16), vídeo UGC) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"cansou de pagar vários apps / filmes e séries sem sair de casa\". Envie o MP4 original e escolha uma capa em que a pessoa e a legenda estejam visíveis. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "VID-02",
@@ -366,6 +622,22 @@
       "revisao": "Regerado após a revisão apontar 'grátis' pronunciado como 'grátio'. Nova fala sem a palavra 'grátis'. Áudio original lip-synced preservado (sem setpts/atempo), fade-out de 0,15 s antes da cartela CTA. Legendas fiéis à fala conferidas com Whisper (small e medium). Versão anterior: task 41f5c67d2f87af5ba88676b0a78b50ec (35 créditos).",
       "task_ids_anteriores": [
         "41f5c67d2f87af5ba88676b0a78b50ec"
+      ],
+      "angulo": "UGC: cansei de pagar caro todo mês",
+      "texto_principal": "Cansei de pagar caro todo mês. 😩\nNo Promax Stream, tudo fica num app só: TV ao vivo, filmes, séries e esportes por R$ 9,90/mês no plano anual.\nPagamento 100% Pix, sem cartão de crédito e sem fidelidade.\nTeste quatro horas sem pagar! Chame no WhatsApp. 👇",
+      "titulo_anuncio": "Tudo num app só por R$ 9,90/mês",
+      "descricao_anuncio": "Teste 4 horas, sem cartão",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o vídeo VID-02 (cansei de pagar caro) e quero testar o Promax Stream por quatro horas.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20v%C3%ADdeo%20VID-02%20%28cansei%20de%20pagar%20caro%29%20e%20quero%20testar%20o%20Promax%20Stream%20por%20quatro%20horas.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça VID-02 (Reels, Stories e Status WhatsApp (9:16), vídeo UGC) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"cansei de pagar caro todo mês\". Não troque a fala nem as legendas do vídeo; se precisar de nova versão, mantenha a frase \"Teste quatro horas sem pagar\". Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
       ]
     },
     {
@@ -388,6 +660,22 @@
       "task_ids_anteriores": [
         "aca41cf181d3582ccba67a18abf35bca",
         "6660aca51ad37018303b543cec11ad14"
+      ],
+      "angulo": "UGC remarketing: teste sem cartão, 100% Pix e sem fidelidade",
+      "texto_principal": "Ainda pensando se vale a pena? 💚\nNo Promax Stream o teste é sem cartão, 100% no Pix e sem fidelidade.\nSão 4 horas grátis, com liberação na hora, para você ver tudo funcionando na sua TV.\nChama no WhatsApp e libere seu teste! 👇",
+      "titulo_anuncio": "Teste sem cartão e sem fidelidade",
+      "descricao_anuncio": "100% Pix · Liberação na hora",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o vídeo VID-03 e quero liberar meu teste grátis de 4 horas do Promax Stream, sem cartão.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20v%C3%ADdeo%20VID-03%20e%20quero%20liberar%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream%2C%20sem%20cart%C3%A3o.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça VID-03 (Reels, Stories e Status WhatsApp (9:16), vídeo UGC) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"teste sem cartão, 100% Pix e sem fidelidade\" (remarketing). Use o MP4 final aprovado; não reative versões anteriores do VID-03. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
       ]
     },
     {
@@ -405,7 +693,23 @@
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "edge-tts + Pillow + ffmpeg",
       "task_id": null,
-      "creditos": 0
+      "creditos": 0,
+      "angulo": "Narrado: cinema em casa por R$ 9,90/mês",
+      "texto_principal": "Assista aos seus filmes e à sua série favorita sem sair de casa. 🍿\nNo Promax Stream, tudo fica num só app: filmes, séries, TV ao vivo e esportes.\nA partir de R$ 9,90/mês no plano anual.\nPeça seu teste grátis de 4 horas no WhatsApp! 👇",
+      "titulo_anuncio": "Cinema em casa por R$ 9,90/mês",
+      "descricao_anuncio": "Tudo num só app · Teste grátis 4h",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o vídeo VID-04 (cinema em casa) e quero meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20v%C3%ADdeo%20VID-04%20%28cinema%20em%20casa%29%20e%20quero%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça VID-04 (Reels, Stories e Status WhatsApp (9:16), vídeo narrado) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"cinema em casa por R$ 9,90/mês\". Não remova as legendas do vídeo, pois muita gente assiste sem som. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     },
     {
       "id": "VID-05",
@@ -422,7 +726,36 @@
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "edge-tts + Pillow + ffmpeg",
       "task_id": null,
-      "creditos": 0
+      "creditos": 0,
+      "angulo": "Narrado: chega de pagar caro em vários apps",
+      "texto_principal": "Chega de pagar caro em vários apps! 🚫💸\nNo Promax Stream tem esportes, séries e filmes na TV ou no celular, a partir de R$ 9,90/mês no plano anual.\n100% Pix, sem cartão de crédito e sem fidelidade.\nChame no WhatsApp e libere seu teste grátis de 4 horas! 👇",
+      "titulo_anuncio": "Chega de pagar caro em vários apps",
+      "descricao_anuncio": "100% Pix, sem cartão e sem fidelidade",
+      "cta_meta": "Enviar mensagem no WhatsApp",
+      "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
+      "mensagem_whatsapp": "Olá! Vi o vídeo VID-05 (chega de pagar caro) e quero liberar meu teste grátis de 4 horas do Promax Stream.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20v%C3%ADdeo%20VID-05%20%28chega%20de%20pagar%20caro%29%20e%20quero%20liberar%20meu%20teste%20gr%C3%A1tis%20de%204%20horas%20do%20Promax%20Stream.",
+      "posicionamento": "Reels, Stories e Status WhatsApp (9:16)",
+      "passo_a_passo": [
+        "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
+        "2. No anúncio, envie a peça VID-05 (Reels, Stories e Status WhatsApp (9:16), vídeo narrado) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
+        "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
+        "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
+        "5. Mantenha o ângulo \"chega de pagar caro em vários apps\" com a oferta de fundo de funil. Não remova as legendas do vídeo, pois muita gente assiste sem som. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+      ]
     }
-  ]
+  ],
+  "orientacoes_gerais": {
+    "brief_llm": "Antes de editar qualquer anúncio, leia o Brief Blindado do Negócio (brief-promax-llm.md / .docx) e rode o checklist de 8 pontos.",
+    "limites": "titulo_anuncio até ~40 caracteres; descricao_anuncio até ~50 caracteres.",
+    "botoes": {
+      "whatsapp": "Enviar mensagem no WhatsApp",
+      "landing_page": "Saiba mais"
+    },
+    "destinos": {
+      "whatsapp": "https://wa.me/5531953480200",
+      "landing_page": "https://promax.viralmedia.vip"
+    },
+    "observacao_mensagem_whatsapp": "Nos anúncios com destino Landing Page, mensagem_whatsapp fica vazia porque o clique vai para o site; o botão de WhatsApp da própria landing page continua disponível."
+  }
 }

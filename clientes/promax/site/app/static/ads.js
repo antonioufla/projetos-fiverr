@@ -86,6 +86,21 @@
     }
   }
 
+  function copiarBrief(botao) {
+    fetch(base + "/static/ads/brief-promax-llm.md")
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("brief");
+        return resp.text();
+      })
+      .then(function (texto) { copiar(texto, botao); })
+      .catch(function () {
+        botao.textContent = "Não foi possível copiar";
+        setTimeout(function () {
+          botao.textContent = botao.getAttribute("data-label") || "Copiar Brief para LLM";
+        }, 1800);
+      });
+  }
+
   function abrirLightbox(item) {
     lightboxImg.src = urlArquivo(item.arquivo);
     lightboxImg.alt = item.titulo || "Criativo";
@@ -110,9 +125,9 @@
     return el;
   }
 
-  function bloco(titulo, texto) {
+  function bloco(titulo, texto, classe) {
     var wrap = document.createElement("div");
-    wrap.className = "ads-bloco";
+    wrap.className = "ads-bloco" + (classe ? " " + classe : "");
     var h = document.createElement("h3");
     h.textContent = titulo;
     var p = document.createElement("p");
@@ -122,12 +137,12 @@
     return wrap;
   }
 
-  function botaoCopiar(texto) {
+  function botaoCopiar(texto, rotulo) {
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "btn bo";
-    btn.textContent = "Copiar legenda";
-    btn.setAttribute("data-label", "Copiar legenda");
+    btn.textContent = rotulo;
+    btn.setAttribute("data-label", rotulo);
     btn.addEventListener("click", function () { copiar(texto || "", btn); });
     return btn;
   }
@@ -141,9 +156,138 @@
     return a;
   }
 
+  function fichaCompleta(item) {
+    var linhas = [
+      "ID: " + (item.id || ""),
+      "Peça: " + (item.titulo || ""),
+      "Formato: " + (item.subtipo || ""),
+      "Etapa do funil: " + (item.etapa_funil || ""),
+      "Ângulo: " + (item.angulo || ""),
+      "",
+      "Texto Principal (Primary Text):",
+      item.texto_principal || "",
+      "",
+      "Título do anúncio (Headline): " + (item.titulo_anuncio || ""),
+      "Descrição (Description): " + (item.descricao_anuncio || ""),
+      "Botão CTA (Call to Action): " + (item.cta_meta || item.cta || ""),
+      "Objetivo da campanha: " + (item.objetivo_campanha || ""),
+      "Posicionamento: " + (item.posicionamento || ""),
+      "Destino: " + (item.destino || "")
+    ];
+    if (item.mensagem_whatsapp) {
+      linhas.push("Mensagem WhatsApp: " + item.mensagem_whatsapp);
+    }
+    linhas.push("");
+    linhas.push("Passo a passo:");
+    (item.passo_a_passo || []).forEach(function (passo) {
+      linhas.push(passo);
+    });
+    return linhas.join("\n");
+  }
+
+  function blocoDestino(item) {
+    var wrap = document.createElement("div");
+    wrap.className = "ads-bloco ads-destino";
+    var h = document.createElement("h3");
+    h.textContent = "Objetivo, posicionamento e destino";
+    wrap.appendChild(h);
+
+    var objetivo = document.createElement("p");
+    objetivo.innerHTML = "";
+    objetivo.textContent = (item.objetivo_campanha || "") + " · " + (item.posicionamento || "");
+    wrap.appendChild(objetivo);
+
+    var destino = document.createElement("p");
+    destino.className = "ads-destino-url";
+    var link = document.createElement("a");
+    link.href = item.destino || "#";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = item.destino || "";
+    destino.appendChild(document.createTextNode("Destino: "));
+    destino.appendChild(link);
+    wrap.appendChild(destino);
+
+    if (item.mensagem_whatsapp) {
+      var msg = document.createElement("p");
+      msg.className = "ads-whatsapp-msg";
+      msg.textContent = "Mensagem pré-preenchida: " + item.mensagem_whatsapp;
+      wrap.appendChild(msg);
+    }
+    return wrap;
+  }
+
+  function blocoPassos(item) {
+    var det = document.createElement("details");
+    det.className = "ads-passos";
+    det.open = true;
+    var sum = document.createElement("summary");
+    sum.textContent = "Ver passo a passo da peça";
+    det.appendChild(sum);
+    var ol = document.createElement("ol");
+    (item.passo_a_passo || []).forEach(function (passo) {
+      var li = document.createElement("li");
+      li.textContent = String(passo || "").replace(/^\d+\.\s*/, "");
+      ol.appendChild(li);
+    });
+    det.appendChild(ol);
+    return det;
+  }
+
+  function blocoMeta(item) {
+    var wrap = document.createElement("div");
+    wrap.className = "ads-meta-copy";
+    wrap.appendChild(bloco("Título do anúncio (Headline)", item.titulo_anuncio));
+    wrap.appendChild(bloco("Descrição (Description)", item.descricao_anuncio));
+    var cta = document.createElement("p");
+    cta.className = "ads-cta-meta";
+    cta.textContent = "Botão CTA: " + (item.cta_meta || item.cta || "");
+    wrap.appendChild(cta);
+    return wrap;
+  }
+
+  function preencherCorpo(body, item, rotuloBaixar) {
+    var selos = document.createElement("div");
+    selos.className = "ads-selos";
+    selos.appendChild(selo(item.id || "", "id"));
+    if (item.tipo === "video") selos.appendChild(selo(rotuloTipoVideo(item), "tipo"));
+    else selos.appendChild(selo(rotuloFormato(item), "tipo"));
+    selos.appendChild(selo(item.etapa_funil || "", "funil"));
+    if (duracao(item)) selos.appendChild(selo(duracao(item), "duracao"));
+
+    var titulo = document.createElement("h2");
+    titulo.textContent = item.titulo || item.id;
+
+    var principal = bloco("Texto principal (Primary Text)", item.texto_principal, "ads-principal");
+    var copiarPrincipal = botaoCopiar(item.texto_principal, "Copiar texto principal");
+    principal.appendChild(copiarPrincipal);
+
+    var acoes = document.createElement("div");
+    acoes.className = "ads-acoes";
+    acoes.appendChild(botaoCopiar(fichaCompleta(item), "Copiar ficha completa deste anúncio (para LLM / Meta Ads)"));
+    acoes.appendChild(botaoBaixar(item, rotuloBaixar));
+
+    body.appendChild(selos);
+    body.appendChild(titulo);
+    if (item.angulo) {
+      var angulo = document.createElement("p");
+      angulo.className = "ads-angulo";
+      angulo.textContent = "Ângulo: " + item.angulo;
+      body.appendChild(angulo);
+    }
+    if (item.tipo === "video") body.appendChild(bloco("Fala / Roteiro", item.copy_ou_fala));
+    else body.appendChild(bloco("Copy da arte", item.copy_ou_fala));
+    body.appendChild(principal);
+    body.appendChild(blocoMeta(item));
+    body.appendChild(blocoDestino(item));
+    body.appendChild(blocoPassos(item));
+    body.appendChild(acoes);
+  }
+
   function cardVideo(item) {
     var card = document.createElement("article");
     card.className = "ads-card video";
+    card.id = String(item.id || "").toLowerCase();
     var media = document.createElement("div");
     media.className = "ads-media video";
     var video = document.createElement("video");
@@ -160,22 +304,7 @@
 
     var body = document.createElement("div");
     body.className = "ads-body";
-    var selos = document.createElement("div");
-    selos.className = "ads-selos";
-    selos.appendChild(selo(rotuloTipoVideo(item), "tipo"));
-    selos.appendChild(selo(item.etapa_funil || "", "funil"));
-    if (duracao(item)) selos.appendChild(selo(duracao(item), "duracao"));
-    var titulo = document.createElement("h2");
-    titulo.textContent = item.titulo || item.id;
-    var acoes = document.createElement("div");
-    acoes.className = "ads-acoes";
-    acoes.appendChild(botaoCopiar(item.legenda_post));
-    acoes.appendChild(botaoBaixar(item, "Baixar MP4"));
-    body.appendChild(selos);
-    body.appendChild(titulo);
-    body.appendChild(bloco("Fala / Roteiro", item.copy_ou_fala));
-    body.appendChild(bloco("Legenda pronta", item.legenda_post));
-    body.appendChild(acoes);
+    preencherCorpo(body, item, "Baixar MP4");
     card.appendChild(media);
     card.appendChild(body);
     return card;
@@ -184,6 +313,7 @@
   function cardImagem(item) {
     var card = document.createElement("article");
     card.className = "ads-card imagem";
+    card.id = String(item.id || "").toLowerCase();
     var media = document.createElement("button");
     media.type = "button";
     media.className = "ads-media " + formatoDe(item);
@@ -204,20 +334,7 @@
 
     var body = document.createElement("div");
     body.className = "ads-body";
-    var selos = document.createElement("div");
-    selos.className = "ads-selos";
-    selos.appendChild(selo(rotuloFormato(item), "tipo"));
-    selos.appendChild(selo(item.etapa_funil || "", "funil"));
-    var titulo = document.createElement("h2");
-    titulo.textContent = item.titulo || item.id;
-    var acoes = document.createElement("div");
-    acoes.className = "ads-acoes";
-    acoes.appendChild(botaoCopiar(item.legenda_post));
-    acoes.appendChild(botaoBaixar(item, "Baixar JPG"));
-    body.appendChild(selos);
-    body.appendChild(titulo);
-    body.appendChild(bloco("Legenda pronta", item.legenda_post));
-    body.appendChild(acoes);
+    preencherCorpo(body, item, "Baixar JPG");
     card.appendChild(media);
     card.appendChild(body);
     return card;
@@ -264,6 +381,11 @@
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "Escape" && !lightbox.hidden) fecharLightbox();
   });
+
+  var copiarBriefBtn = document.getElementById("copiar-brief");
+  if (copiarBriefBtn) {
+    copiarBriefBtn.addEventListener("click", function () { copiarBrief(copiarBriefBtn); });
+  }
 
   fetch(base + "/static/ads/manifest.json")
     .then(function (resp) {

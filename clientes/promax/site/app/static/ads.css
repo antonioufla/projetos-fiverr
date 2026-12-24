@@ -30,6 +30,20 @@
 .ads-zip{width:100%}
 .ads-back-inline{padding:0}
 
+.ads-brief-destaque{padding:8px 0 16px}
+.ads-brief-card{
+  padding:18px 16px 16px;
+  border-radius:20px;
+  background:linear-gradient(180deg,rgba(14,165,233,.14),rgba(17,24,39,.96));
+  border:1px solid rgba(14,165,233,.38);
+  box-shadow:var(--shadow);
+}
+.ads-brief-card h2{margin:0 0 8px;font-size:clamp(22px,4vw,30px);letter-spacing:-.03em}
+.ads-brief-card p{margin:0 0 14px;color:#E2E8F0;font-size:15px}
+.ads-brief-acoes{display:grid;gap:8px}
+.ads-brief-acoes .btn{width:100%;min-height:46px;text-align:center}
+.ads-brief-acoes-topo{margin:0 0 8px}
+
 .ads-filtros{
   position:static;
   padding:12px 0 10px;
@@ -68,7 +82,7 @@
 .ads-contagem{margin:0;color:var(--muted);font-size:13px}
 
 .ads-lista{padding:20px 0 8px}
-.ads-grid{display:grid;gap:16px}
+.ads-grid{display:grid;gap:18px}
 .ads-card{
   background:var(--card);
   border:1px solid var(--line);
@@ -112,10 +126,12 @@
   font-size:11px;font-weight:800;
   letter-spacing:.02em;
 }
+.ads-selo.id{background:rgba(248,250,252,.1);color:#F8FAFC}
 .ads-selo.tipo{background:rgba(14,165,233,.16);color:#7DD3FC}
 .ads-selo.funil{background:rgba(34,197,94,.14);color:#86efac}
 .ads-selo.duracao{background:rgba(248,250,252,.08);color:#E2E8F0}
 .ads-card h2{margin:0;font-size:18px;letter-spacing:-.02em;line-height:1.25}
+.ads-angulo{margin:0;color:#7DD3FC;font-size:13px;font-weight:700}
 .ads-bloco{
   background:#0b1220;
   border:1px solid var(--line);
@@ -130,6 +146,43 @@
   color:var(--muted);
 }
 .ads-bloco p{margin:0;color:#E2E8F0;font-size:14px;white-space:pre-wrap}
+.ads-bloco .btn{width:100%;margin-top:10px;min-height:42px}
+.ads-principal{border-color:rgba(34,197,94,.35)}
+.ads-meta-copy{
+  display:grid;gap:8px;
+  padding:10px;
+  border-radius:14px;
+  background:rgba(14,165,233,.08);
+  border:1px solid rgba(14,165,233,.28);
+}
+.ads-cta-meta{
+  margin:0;
+  padding:10px 12px;
+  border-radius:12px;
+  background:rgba(34,197,94,.16);
+  color:#bbf7d0;
+  font-weight:800;
+  font-size:14px;
+}
+.ads-destino-url{margin-top:8px !important;word-break:break-all}
+.ads-destino-url a{color:#7DD3FC;font-weight:700}
+.ads-whatsapp-msg{margin-top:8px !important}
+.ads-passos{
+  background:#0b1220;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:10px 12px 12px;
+}
+.ads-passos summary{
+  cursor:pointer;
+  font-weight:800;
+  color:#F8FAFC;
+  min-height:36px;
+  display:flex;
+  align-items:center;
+}
+.ads-passos ol{margin:8px 0 0;padding-left:20px;color:#E2E8F0;font-size:14px}
+.ads-passos li{margin:0 0 8px}
 .ads-acoes{display:grid;gap:8px}
 .ads-acoes .btn{width:100%;min-height:44px}
 .ads-copiado{background:linear-gradient(180deg,#34d36e,var(--green));color:#052e16}
@@ -194,22 +247,101 @@
 .ads-lightbox-meta h2{margin:0;font-size:18px}
 .ads-lightbox-meta .btn{width:100%}
 
+.brief-conteudo{padding:8px 0 32px}
+.brief-doc{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:18px 16px 22px;
+  box-shadow:var(--shadow);
+}
+.brief-doc h1,.brief-doc h2,.brief-doc h3,.brief-doc h4{
+  letter-spacing:-.03em;
+  line-height:1.25;
+}
+.brief-doc h1{font-size:clamp(24px,5vw,34px);margin:0 0 10px}
+.brief-doc h2{font-size:clamp(20px,4vw,26px);margin:28px 0 10px;color:#F8FAFC}
+.brief-doc h3{font-size:18px;margin:20px 0 8px;color:#7DD3FC}
+.brief-doc h4{font-size:16px;margin:16px 0 8px}
+.brief-doc p,.brief-doc li{color:#E2E8F0;font-size:15px}
+.brief-doc p{margin:0 0 12px}
+.brief-doc ul,.brief-doc ol{margin:0 0 14px;padding-left:22px}
+.brief-doc li{margin:0 0 6px}
+.brief-doc hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.brief-doc blockquote{
+  margin:0 0 16px;
+  padding:12px 14px;
+  border-left:4px solid #0EA5E9;
+  background:rgba(14,165,233,.1);
+  border-radius:0 12px 12px 0;
+}
+.brief-doc blockquote p{margin:0}
+.brief-doc code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.92em;
+  background:#0b1220;
+  padding:1px 6px;
+  border-radius:6px;
+  color:#bbf7d0;
+}
+.brief-doc pre{
+  overflow:auto;
+  background:#0b1220;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:14px;
+  margin:0 0 16px;
+}
+.brief-doc pre code{padding:0;background:transparent;color:#E2E8F0;white-space:pre-wrap}
+.brief-tabela-wrap{overflow:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:14px}
+.brief-doc table{width:100%;border-collapse:collapse;min-width:640px}
+.brief-doc th,.brief-doc td{
+  text-align:left;
+  vertical-align:top;
+  padding:10px 12px;
+  border-bottom:1px solid var(--line);
+  font-size:13.5px;
+  color:#E2E8F0;
+}
+.brief-doc th{background:#0b1220;color:#7DD3FC;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.brief-alerta{
+  margin:18px 0;
+  padding:14px 14px 6px;
+  border-radius:16px;
+  background:rgba(127,29,29,.28);
+  border:1px solid rgba(248,113,113,.55);
+}
+.brief-alerta h2{color:#fecaca;margin-top:0}
+.brief-alerta h3{color:#fca5a5}
+.brief-alerta p,.brief-alerta li,.brief-alerta td{color:#fee2e2}
+.brief-alerta blockquote{
+  border-left-color:#f87171;
+  background:rgba(127,29,29,.35);
+}
+
 @media (min-width:760px){
   .ads-hero{padding:40px 0 12px}
   .ads-zip{width:auto;min-width:280px}
+  .ads-brief-acoes{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ads-brief-acoes-topo{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ads-filtros{
     position:sticky;top:65px;z-index:20;
     backdrop-filter:blur(16px);
     padding:14px 0 12px;
   }
-  .ads-grid{grid-template-columns:repeat(2,1fr);align-items:start}
-  .ads-acoes{grid-template-columns:1fr 1fr}
+  .ads-card{
+    display:grid;
+    grid-template-columns:minmax(240px,340px) 1fr;
+    align-items:start;
+  }
+  .ads-media.video,.ads-media.stories{max-height:620px}
+  .ads-acoes{grid-template-columns:1fr}
   .ads-lightbox-meta{grid-template-columns:1fr auto;align-items:center}
   .ads-lightbox-meta .btn{width:auto;min-width:180px}
+  .brief-doc{padding:28px 28px 32px}
 }
 @media (min-width:1040px){
-  .ads-grid{grid-template-columns:repeat(3,1fr)}
-  .ads-card.video{grid-column:span 1}
+  .ads-brief-acoes-topo{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){
   .ads-chip,.ads-back{transition:none}
