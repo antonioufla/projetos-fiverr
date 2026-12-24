@@ -26,6 +26,7 @@ async def cabecalhos(request, call_next):
     resp = await call_next(request)
     resp.headers.setdefault("X-Robots-Tag", "noindex, nofollow")
     if request.url.path.startswith("/static/") and resp.status_code == 200:
+        # CSS/JS levam ?v=VERSAO; imagens em /static/img/ tambem podem ficar em cache.
         resp.headers["Cache-Control"] = "public, max-age=604800"
     return resp
 
