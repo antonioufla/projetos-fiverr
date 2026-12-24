@@ -11,6 +11,8 @@ planos (anual em destaque / semestral / mensal) e ativação em 3 passos + FAQ.
 Todos os CTAs abrem o WhatsApp +55 31 95348-0200 com mensagem pré-preenchida.
 Página com `noindex, nofollow` (subdomínio de upsell/demo). Sem banco e sem framework.
 Imagens em `app/static/img/`, servidas em `/static/` com cache.
+Kit de criativos em `/ads` (também `/ads/`): 15 imagens e 5 vídeos em `app/static/ads/`,
+com download único em `/ads/baixar-tudo.zip` (gerado na hora, sem zip duplicado no git).
 
 ## Páginas legais e rodapé
 Páginas enxutas em `/privacidade` e `/termos` (também `/privacidade.html` e `/termos.html`),
