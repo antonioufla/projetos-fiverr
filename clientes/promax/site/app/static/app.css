@@ -497,3 +497,43 @@ footer p{margin:8px 0 0}
 .faq-more a:hover{color:#fff}
 .faq-links{margin:22px 0 0;color:var(--muted);font-size:14px;text-align:center}
 .faq-links a{color:var(--green2);font-weight:700}
+
+/* Seção "Chega de pagar vários apps separados" */
+.eco-simples{
+  max-width:720px;margin:0 auto;
+  padding:30px 20px 26px;text-align:center;
+  background:
+    radial-gradient(120% 80% at 50% 0%,rgba(34,197,94,.16),transparent 60%),
+    linear-gradient(180deg,#0f1b2d,#0d1526 60%,#111827);
+  border-color:rgba(34,197,94,.24);
+}
+.eco-simples h2{margin:0 0 10px}
+.eco-lead{margin:0 auto;max-width:52ch;color:#E2E8F0;font-size:16px;line-height:1.5}
+.eco-cats{
+  list-style:none;margin:16px 0 0;padding:0;
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px;
+}
+.eco-cats li{
+  padding:6px 12px;border-radius:999px;
+  border:1px solid rgba(34,211,238,.24);background:rgba(34,211,238,.07);
+  color:#CFFAFE;font-size:13px;font-weight:700;
+}
+.eco-oferta{
+  margin:20px auto 0;max-width:420px;padding:18px 16px 16px;
+  border-radius:18px;
+  background:linear-gradient(180deg,#12261c,#0d1a14 60%,#111827);
+  border:1px solid rgba(34,197,94,.3);
+}
+.eco-oferta .eco-label{margin-bottom:8px}
+.eco-preco small{font-size:.45em;color:#D1FAE5;margin-left:4px;letter-spacing:0}
+.eco-economia{
+  display:inline-block;margin:12px 0 0;padding:6px 12px;border-radius:999px;
+  background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.35);
+  color:#bbf7d0;font-size:13.5px;font-weight:700;
+}
+.eco-texto{margin:18px auto 0;max-width:56ch;color:#CBD5E1;font-size:15px;line-height:1.55}
+.eco-teste{margin:8px auto 18px;color:#D1FAE5;font-size:15px;font-weight:700}
+.eco-simples .eco-cta{width:100%;max-width:360px}
+@media (min-width:760px){
+  .eco-simples{padding:40px 36px 34px}
+}
