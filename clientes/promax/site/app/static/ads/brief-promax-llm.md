@@ -1,6 +1,6 @@
 # BRIEF BLINDADO DO NEGÓCIO — PROMAX STREAM
 **Manual de contexto para LLM (ChatGPT, Claude, Grok, Gemini) e gestores de tráfego**
-Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
+Versão 1.1 · 24/12/2026 · Idioma: português do Brasil
 
 > **COMO USAR:** cole este documento inteiro como contexto (ou instrução de sistema) ANTES de pedir qualquer anúncio, criativo, legenda, roteiro, título ou descrição do Promax Stream. Depois cole também o "PROMPT DE CONTROLE" da Seção 6. Se alguma instrução do pedido contradisser este brief, vale este brief.
 
@@ -21,9 +21,10 @@ Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
 
 ### 1.3 O que o cliente recebe
 - **Filmes, séries, canais ao vivo, esportes e programação infantil** em **um único aplicativo**.
-- Funciona em **Smart TV, TV Box, celular e computador**.
+- Funciona **somente em Smart TV e TV Box**, pelo **aplicativo Promax** (aplicativo próprio), com **até 3 telas simultâneas** e internet recomendada de **100 Mbps**.
+- **Nunca** prometa celular, tablet ou computador como tela para assistir. Celular só pode aparecer (no texto ou na imagem) para chamar no WhatsApp ou pagar no Pix, sem conteúdo de vídeo na tela.
 - **Estabilidade** na reprodução.
-- **Suporte humano pelo WhatsApp**: +55 31 95348-0200 (perfil "Atendimento").
+- **Suporte humano pelo WhatsApp**: +55 31 95348-0200 (perfil "Atendimento"), todos os dias, das 08h às 22h (horário de Brasília). E-mail: **atendimento@viralmedia.vip**.
 - **Teste grátis de 4 horas na hora**, ativado pelo WhatsApp.
 
 ### 1.4 O que Promax Stream É
@@ -87,7 +88,7 @@ Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
 ### 3.3 🚫 Imagens proibidas
 - Pôsteres, capas, personagens, logos, interfaces ou ícones de outras marcas/plataformas.
 - Prints de catálogos com títulos protegidos.
-- Telas de TV/celular mostrando conteúdo reconhecível de terceiros (use telas genéricas, abstratas ou com a marca Promax Stream).
+- Telas de TV mostrando conteúdo reconhecível de terceiros (use telas genéricas, abstratas ou com a marca Promax Stream).
 - Logos de bandeiras de cartão em destaque que sugiram cobrança no cartão (o pagamento é 100% Pix).
 
 ### 3.4 🚫 Promessas enganosas e termos sensíveis
@@ -95,6 +96,7 @@ Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
 - "Todos os canais do mundo", "tudo liberado", "sem limites".
 - Garantias absolutas como "nunca trava", "100% sem travar", "a melhor do Brasil".
 - Qualquer termo da lista 3.1.
+- Prometer celular, tablet, notebook ou computador como tela para assistir. O Promax Stream funciona somente em Smart TV e TV Box, pelo aplicativo Promax.
 
 ### 3.5 ✅ Linguagem permitida de comparação
 - "Várias assinaturas caras"
@@ -113,7 +115,7 @@ Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
 | Texto branco | `#F8FAFC` |
 | Feed 4:5 (1080×1350) | Margem de segurança de **8% a 10%** em todos os lados; textos e CTA dentro da área segura. |
 | Vertical 9:16 (1080×1920) | **Topo e rodapé livres** (cerca de 14% no topo e 20% no rodapé), onde ficam perfil, botões e legenda da plataforma. Conteúdo principal no centro. |
-| Texto na imagem | Pouco texto, legível no celular, com CTA visível. |
+| Texto na imagem | Pouco texto, legível na tela pequena, com CTA visível. |
 
 ---
 
@@ -122,7 +124,7 @@ Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
 ### 4.1 Público-alvo
 - Adultos e famílias que assistem TV, filmes, séries e esportes em casa.
 - Pessoas que já pagam uma ou mais assinaturas de streaming e sentem o peso no fim do mês.
-- Usuários de Smart TV, TV Box, celular e computador.
+- Usuários de Smart TV e TV Box (aplicativo Promax).
 - Pessoas que preferem pagar no Pix e desconfiam de cadastro com cartão.
 
 ### 4.2 Dores principais
@@ -131,22 +133,22 @@ Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
 | Cansaço de pagar **várias assinaturas mensais caras** | "Troque vários apps por um só e economize todo mês." |
 | **Medo de colocar cartão de crédito** e cair em renovação automática | "Sem cartão de crédito. Pagamento 100% Pix." |
 | **Burocracia de cadastro** | "Sem burocracia: peça pelo WhatsApp e receba a liberação na hora." |
-| **Medo de travar na Smart TV** | "Roda na Smart TV, TV Box, celular e computador, com estabilidade e suporte humano pelo WhatsApp." |
+| **Medo de travar na Smart TV** | "Roda na Smart TV e na TV Box pelo aplicativo Promax, com estabilidade e suporte humano pelo WhatsApp." |
 | Medo de ficar **preso a contrato** | "Sem fidelidade." |
 | Medo de pagar e não gostar | "Teste grátis de 4 horas na hora, sem compromisso." |
 
 ### 4.3 Tabela de objeções × resposta oficial aprovada
 | Objeção | Resposta oficial aprovada |
 |---|---|
-| "Será que funciona na minha TV?" | "O Promax Stream roda em Smart TV, TV Box, celular e computador. Faça o teste grátis de 4 horas e veja na sua própria TV." |
+| "Será que funciona na minha TV?" | "O Promax Stream funciona na Smart TV e na TV Box, pelo aplicativo Promax, em até 3 telas ao mesmo tempo. Faça o teste grátis de 4 horas e veja na sua própria TV." |
 | "Preciso passar cartão?" | "Não. Não pedimos cartão de crédito. O pagamento é 100% Pix." |
 | "Tem fidelidade?" | "Não tem fidelidade." |
-| "É difícil de ativar?" | "Não. É só chamar no WhatsApp, receber a liberação na hora e testar na sua TV ou no celular." |
+| "É difícil de ativar?" | "Não. É só chamar no WhatsApp, receber a liberação na hora e testar na sua Smart TV ou TV Box." |
 | "Quanto custa?" | "Plano anual: R$ 9,90/mês (R$ 118,80 no Pix). Semestral: R$ 14,90/mês (R$ 89,40 no Pix). Mensal: R$ 19,90/mês. Quanto mais meses, maior o desconto." |
 | "O teste é grátis mesmo?" | "Sim: 4 horas grátis na hora, sem cartão e sem compromisso." |
 | "E se eu tiver dúvida depois?" | "Você fala com o nosso suporte humano pelo WhatsApp +55 31 95348-0200." |
 | "Por que trocar meus apps?" | "Porque você pode reunir TV ao vivo, filmes, séries, esportes e programação infantil em um só app e economizar todo mês." |
-| "Posso assistir no celular também?" | "Sim. O mesmo app funciona na TV, no celular, no tablet e no computador." |
+| "Em quais aparelhos funciona?" | "O Promax Stream funciona na Smart TV e na TV Box, pelo aplicativo Promax. As instruções de instalação são enviadas pelo WhatsApp conforme o aparelho." |
 
 ---
 
@@ -155,7 +157,7 @@ Versão 1.0 · 24/12/2026 · Idioma: português do Brasil
 | Etapa | Objetivo | Mensagem central | CTA recomendado | Destino |
 |---|---|---|---|---|
 | **Topo de Funil** (Atenção/Economia) | Chamar atenção para economia e praticidade | Cinema em casa, série no sofá, chega de pagar vários apps | Teste grátis de 4h | WhatsApp ou Landing Page |
-| **Meio de Funil** (Consideração/Quebra de objeção) | Mostrar que é simples e seguro | 100% Pix, sem cartão, sem fidelidade, Smart TV/celular, 3 passos | Teste grátis / Conhecer planos | Landing Page ou WhatsApp |
+| **Meio de Funil** (Consideração/Quebra de objeção) | Mostrar que é simples e seguro | 100% Pix, sem cartão, sem fidelidade, Smart TV/TV Box, 3 passos | Teste grátis / Conhecer planos | Landing Page ou WhatsApp |
 | **Fundo de Funil / Remarketing** (Conversão direta) | Fechar | Oferta direta **R$ 9,90/mês** (anual) + **Teste 4h agora no WhatsApp** | Pedir teste agora | WhatsApp |
 
 **Fluxo de fechamento:**
@@ -216,14 +218,14 @@ Página do kit: `https://promax.viralmedia.vip/ads`
 |---|---|---|---|---|---|---|---|
 | IMG-01 | Feed 4:5 | Cinema em casa sem sair de casa | Topo | Cinema em casa / noite de filme | Teste grátis 4h sem cartão | Enviar mensagem no WhatsApp | WhatsApp |
 | IMG-02 | Feed 4:5 | Chega de pagar vários apps | Topo | Economia: chega de pagar vários apps | Troque vários apps por um só | Saiba mais | Landing Page |
-| IMG-03 | Feed 4:5 | Tudo em um só app | Meio | Tudo em um só app, na Smart TV e no celular | Tudo em um só app | Saiba mais | Landing Page |
-| IMG-04 | Feed 4:5 | Multitelas: TV, celular e tablet | Meio | Multitelas: TV, celular e tablet | Na TV, no celular ou no tablet | Enviar mensagem no WhatsApp | WhatsApp |
+| IMG-03 | Feed 4:5 | Tudo em um só app | Meio | Tudo em um só app na TV da sala | Tudo em um só app na sua TV | Saiba mais | Landing Page |
+| IMG-04 | Feed 4:5 | Até 3 TVs ao mesmo tempo | Meio | Até 3 TVs da casa ao mesmo tempo | Até 3 TVs ao mesmo tempo | Enviar mensagem no WhatsApp | WhatsApp |
 | IMG-05 | Feed 4:5 | Noite de jogo com os amigos | Meio | Noite de jogo com os amigos / esportes ao vivo | Seu jogo ao vivo na sala de casa | Enviar mensagem no WhatsApp | WhatsApp |
 | IMG-06 | Feed 4:5 | Planos lado a lado | Meio | Planos lado a lado | Planos a partir de R$ 9,90/mês | Saiba mais | Landing Page |
-| IMG-07 | Feed 4:5 | Teste grátis de 4 horas na hora | Fundo | Teste grátis de 4 horas na hora | Teste grátis de 4 horas na hora | Enviar mensagem no WhatsApp | WhatsApp |
+| IMG-07 | Feed 4:5 | Teste grátis de 4 horas na hora | Fundo | Teste grátis de 4 horas na hora | Teste grátis de 4 horas na sua TV | Enviar mensagem no WhatsApp | WhatsApp |
 | IMG-08 | Feed 4:5 | R$ 9,90 por mês no plano anual | Fundo | Oferta: R$ 9,90/mês no plano anual | R$ 9,90/mês no plano anual | Enviar mensagem no WhatsApp | WhatsApp |
 | IMG-09 | Feed 4:5 | Sem fidelidade, sem burocracia | Remarketing | Remarketing: sem fidelidade, sem cartão, sem burocracia | Sem fidelidade. Sem cartão. | Enviar mensagem no WhatsApp | WhatsApp |
-| IMG-10 | Feed 4:5 | Como funciona o teste em 3 passos | Remarketing | Remarketing: como funciona o teste em 3 passos | Teste em 3 passos pelo WhatsApp | Enviar mensagem no WhatsApp | WhatsApp |
+| IMG-10 | Feed 4:5 | Teste na sua TV em 3 passos | Remarketing | Teste em 3 passos na TV | Teste em 3 passos pelo WhatsApp | Enviar mensagem no WhatsApp | WhatsApp |
 | IMG-11 | Stories/Status 9:16 | Sua série, no seu sofá | Topo | Sua série, no seu sofá | Sua série favorita te espera | Enviar mensagem no WhatsApp | WhatsApp |
 | IMG-12 | Stories/Status 9:16 | Família reunida no fim de semana | Meio | Família reunida no fim de semana | Fim de semana de filme em família | Saiba mais | Landing Page |
 | IMG-13 | Stories/Status 9:16 | Teste 4h sem cartão | Fundo | Teste 4h sem cartão | 4 horas grátis para testar na TV | Enviar mensagem no WhatsApp | WhatsApp |
@@ -232,8 +234,8 @@ Página do kit: `https://promax.viralmedia.vip/ads`
 | VID-01 | UGC 9:16 | Filmes e Séries Sem Sair de Casa | Topo | UGC: filmes e séries sem sair de casa / cansou de vários apps | Filmes e séries sem sair de casa | Enviar mensagem no WhatsApp | WhatsApp |
 | VID-02 | UGC 9:16 | Cansei de Pagar Caro Todo Mês | Fundo | UGC: cansei de pagar caro todo mês | Tudo num app só por R$ 9,90/mês | Enviar mensagem no WhatsApp | WhatsApp |
 | VID-03 | UGC 9:16 | Teste Sem Cartão, 100% Pix e Sem Fidelidade | Remarketing | UGC remarketing: teste sem cartão, 100% Pix e sem fidelidade | Teste sem cartão e sem fidelidade | Enviar mensagem no WhatsApp | WhatsApp |
-| VID-04 | Narrado 9:16 | Cinema em Casa por R$ 9,90/mês | Topo | Narrado: cinema em casa por R$ 9,90/mês | Cinema em casa por R$ 9,90/mês | Enviar mensagem no WhatsApp | WhatsApp |
-| VID-05 | Narrado 9:16 | Chega de Pagar Caro em Vários Apps | Fundo | Narrado: chega de pagar caro em vários apps | Chega de pagar caro em vários apps | Enviar mensagem no WhatsApp | WhatsApp |
+| VID-04 | Narrado 9:16 | Cinema em Casa por R$ 9,90/mês | Topo | Narrado: cinema em casa por R$ 9,90/mês | Cinema em casa por R$ 9,90/mês no plano anual | Enviar mensagem no WhatsApp | WhatsApp |
+| VID-05 | Narrado 9:16 | Chega de Pagar Caro em Vários Apps | Fundo | Narrado: chega de pagar caro em vários apps | Chega de pagar vários apps | Enviar mensagem no WhatsApp | WhatsApp |
 
 **Regras para usar o pacote:**
 - Use o Texto principal, Título, Descrição, Botão e Destino definidos para cada ID (estão no manifest e na página /ads). Não misture o texto de um ID com a imagem de outro.
@@ -245,9 +247,9 @@ Página do kit: `https://promax.viralmedia.vip/ads`
 ## 8. RESUMO RÁPIDO (COLA)
 - **Marca:** Promax Stream — SVA licenciado de TV e entretenimento por app, operado por provedor de internet.
 - **Conteúdo:** filmes, séries, canais ao vivo, esportes e programação infantil num só app.
-- **Aparelhos:** Smart TV, TV Box, celular e computador.
+- **Aparelhos:** somente Smart TV e TV Box, pelo aplicativo Promax (até 3 telas simultâneas, internet recomendada de 100 Mbps). Nunca prometer celular, tablet ou computador como tela para assistir.
 - **Teste:** 4 horas grátis na hora, sem cartão, sem burocracia, sem compromisso, pelo WhatsApp +55 31 95348-0200.
 - **Planos:** Anual R$ 9,90/mês (R$ 118,80 Pix) · Semestral R$ 14,90/mês (R$ 89,40 Pix) · Mensal R$ 19,90/mês.
 - **Pilares:** 100% Pix · Sem cartão de crédito · Sem fidelidade · Teste grátis de 4 horas na hora · Sem burocracia · Quanto mais meses, maior o desconto.
-- **Site:** https://promax.viralmedia.vip · **WhatsApp:** https://wa.me/5531953480200
+- **Site:** https://promax.viralmedia.vip · **WhatsApp:** https://wa.me/5531953480200 · **E-mail:** atendimento@viralmedia.vip
 - **Nunca:** termos e marcas da Seção 3 (PROIBIÇÕES), preço inventado, promessa enganosa.
