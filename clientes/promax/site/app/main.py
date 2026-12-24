@@ -361,6 +361,18 @@ def termos():
     return _pagina("termos.html")
 
 
+@app.api_route("/cancelamento", methods=GET_HEAD, response_class=HTMLResponse)
+@app.api_route("/cancelamento/", methods=GET_HEAD, response_class=HTMLResponse)
+def cancelamento():
+    return _pagina("cancelamento.html")
+
+
+@app.api_route("/faq", methods=GET_HEAD, response_class=HTMLResponse)
+@app.api_route("/faq/", methods=GET_HEAD, response_class=HTMLResponse)
+def faq():
+    return _pagina("faq.html")
+
+
 @app.api_route("/robots.txt", methods=GET_HEAD, response_class=PlainTextResponse)
 def robots():
     return PlainTextResponse("User-agent: *\nDisallow: /\n", headers=NOINDEX)
