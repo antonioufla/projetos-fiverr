@@ -482,7 +482,7 @@ footer p{margin:8px 0 0}
 .plan-trust{
   display:flex;align-items:center;justify-content:center;gap:8px;
   margin:12px auto 0;padding:8px 14px;width:fit-content;max-width:100%;
-  border-radius:999px;border:1px solid rgba(34,211,238,.22);
+  border-radius:14px;border:1px solid rgba(34,211,238,.22);line-height:1.5;
   background:rgba(34,211,238,.06);
   color:#CBD5E1;font-size:13.5px;text-align:center;
 }
