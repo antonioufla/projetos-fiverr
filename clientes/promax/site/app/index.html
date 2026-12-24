@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Promax Stream · TV ao vivo, filmes e séries a partir de R$ 12,33/mês</title>
-<meta name="description" content="Promax Stream: TV ao vivo, filmes e séries em um só app. Teste grátis por 4 horas, sem fidelidade e pagamento no Pix.">
+<meta name="description" content="Promax Stream: TV ao vivo, filmes e séries em um só app. A partir de R$ 12,33/mês. Teste grátis por 4 horas, 100% Pix, sem cartão e sem fidelidade.">
 <meta name="theme-color" content="#090D16">
 <link rel="icon" href="{{BASE}}/static/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="{{BASE}}/static/img/hero-tv.jpg?v={{VERSAO}}">
 <link rel="stylesheet" href="{{BASE}}/static/app.css?v={{VERSAO}}">
 </head>
 <body>
@@ -23,263 +24,197 @@
       </svg>
       <span>Promax Stream</span>
     </a>
-    <nav class="nav-links" aria-label="Seções">
-      <a href="#economia">Economia</a>
-      <a href="#filmes">Filmes</a>
-      <a href="#aovivo">Ao vivo</a>
-      <a href="#planos">Planos</a>
-      <a href="#faq">Dúvidas</a>
-    </nav>
     <a class="btn bp btn-sm" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20ativar%20meu%20teste%20gratuito%20de%204%20horas%20do%20Promax%20Stream.">Teste 4h</a>
   </div>
 </header>
 
 <main id="conteudo">
-  <!-- Dobra 1: Hero -->
   <section class="hero" id="topo">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="kicker">Promax Stream · um só app</div>
-        <h1>Sua TV ao vivo, filmes e séries em um só app<br><em>— a partir de R$&nbsp;12,33/mês</em></h1>
-        <p class="lead">Pare de pular de tela em tela. Abra o Promax Stream, escolha o que assistir e dê o play na hora, na TV da sala ou no celular.</p>
-        <p class="price-hero">Plano anual: <b>R$ 12,33/mês</b> · <span>51% OFF</span></p>
-        <ul class="chips">
-          <li>Teste grátis 4h</li>
-          <li>Sem fidelidade</li>
-          <li>100% Pix · Sem cartão</li>
-        </ul>
-        <div class="cta">
-          <a class="btn bp" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20ativar%20meu%20teste%20gratuito%20de%204%20horas%20do%20Promax%20Stream.">Testar Grátis por 4 Horas</a>
-          <a class="btn bo" href="#planos">Ver Planos com até 51% OFF</a>
-        </div>
-        <p class="hero-note">Peça o teste no WhatsApp. Sem cartão de crédito. Você só paga se gostar.</p>
-      </div>
-      <div class="mock" aria-hidden="true">
-        <div class="tv">
-          <div class="tv-bar"><span>Sala · Smart TV</span><span>Promax Stream</span></div>
-          <div class="tv-screen">
-            <div class="ui-top"><div class="ui-logo"><i></i> Promax Stream</div><span style="color:#94A3B8;font-size:11px">Ao vivo · Filmes · Séries</span></div>
-            <div class="hero-tile"><b>Continuar assistindo</b><span>Sua lista, do ponto em que parou</span></div>
-            <div class="row"><div class="tile t1"></div><div class="tile t2"></div><div class="tile t3"></div><div class="tile t4"></div></div>
-          </div>
-        </div>
-        <div class="tv-stand"></div>
-        <div class="phone">
-          <div class="phone-notch"></div>
-          <div class="phone-screen">
-            <div class="ui-logo" style="margin-bottom:6px"><i></i> Promax</div>
-            <div class="hero-tile"><b>Ao vivo agora</b></div>
-            <div class="row"><div class="tile t2"></div><div class="tile t1"></div><div class="tile t3"></div></div>
-          </div>
-        </div>
+    <img class="hero-bg" src="{{BASE}}/static/img/hero-tv.jpg?v={{VERSAO}}" width="1280" height="720" alt="Sala escura com Smart TV 4K e iluminação verde e azul" fetchpriority="high">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap hero-copy">
+      <h1><span>TV ao vivo, filmes e</span><span>séries em um só app</span></h1>
+      <p class="valor">A partir de <b>R$ 12,33/mês</b> no plano anual · Teste grátis de 4h · 100% Pix, sem cartão e sem fidelidade.</p>
+      <div class="hero-actions">
+        <a class="btn bp hero-cta" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20ativar%20meu%20teste%20gratuito%20de%204%20horas%20do%20Promax%20Stream.">Testar Grátis por 4 Horas</a>
+        <a class="hero-link" href="#planos">Ver planos com até 51% OFF ↓</a>
       </div>
     </div>
   </section>
 
-  <!-- Dobra 2: economia -->
+  <section id="catalogo">
+    <div class="wrap reveal">
+      <h2>Tudo o que você gosta de assistir</h2>
+      <p class="sub">Ação, séries, esportes, comédia e infantil no mesmo app.</p>
+    </div>
+    <div class="posters reveal" tabindex="0" aria-label="Categorias do catálogo">
+      <article class="poster">
+        <img src="{{BASE}}/static/img/cat-acao.jpg?v={{VERSAO}}" width="640" height="853" alt="Carro esportivo em rua molhada à noite, clima de ação">
+        <div class="poster-meta">
+          <h3>Ação</h3>
+          <p>Noites de adrenalina</p>
+        </div>
+      </article>
+      <article class="poster">
+        <img src="{{BASE}}/static/img/cat-series.jpg?v={{VERSAO}}" width="640" height="853" alt="Figura de sobretudo diante de uma cidade iluminada à noite">
+        <div class="poster-meta">
+          <h3>Séries</h3>
+          <p>Maratona até o fim</p>
+        </div>
+      </article>
+      <article class="poster">
+        <img src="{{BASE}}/static/img/cat-esportes.jpg?v={{VERSAO}}" width="640" height="853" alt="Estádio de futebol lotado sob holofotes à noite">
+        <div class="poster-meta">
+          <h3>Esportes</h3>
+          <p>Jogo ao vivo agora</p>
+        </div>
+      </article>
+      <article class="poster">
+        <img src="{{BASE}}/static/img/cat-comedia.jpg?v={{VERSAO}}" width="640" height="853" alt="Amigos rindo no sofá com pipoca em noite de filme">
+        <div class="poster-meta">
+          <h3>Comédia</h3>
+          <p>Risada para desligar</p>
+        </div>
+      </article>
+      <article class="poster">
+        <img src="{{BASE}}/static/img/cat-infantil.jpg?v={{VERSAO}}" width="640" height="853" alt="Criatura animada navegando em uma folha por um rio luminoso">
+        <div class="poster-meta">
+          <h3>Infantil</h3>
+          <p>Aventura em família</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section id="economia">
     <div class="wrap reveal">
-      <div class="sec-kicker">Por que trocar</div>
-      <h2>Por que trocar vários gastos por um só app</h2>
-      <p class="sub">Hoje muita gente soma mensalidades separadas e chega fácil a R$ 100, R$ 150 ou até mais de R$ 200 por mês. No Promax Stream, TV ao vivo, filmes e séries ficam juntos — a partir de R$ 12,33/mês no plano anual.</p>
+      <h2>Economia direta ao ponto</h2>
+      <p class="sub">Compare em 3 segundos o que você paga hoje e o que cabe no Promax Stream.</p>
       <div class="compare">
         <article class="cmp bad">
-          <h3>Vários gastos, várias telas</h3>
-          <div class="big">R$ 100 a R$ 200+/mês</div>
+          <h3>Vários apps separados</h3>
+          <p class="big">R$ 150 a R$ 200+/mês</p>
           <ul>
-            <li>Uma mensalidade para cada tipo de conteúdo</li>
-            <li>Várias senhas, vários apps, várias cobranças</li>
-            <li>Você paga mesmo no mês em que quase não assiste</li>
-            <li>A conta cresce sem você perceber</li>
+            <li>Várias mensalidades</li>
+            <li>Várias senhas</li>
+            <li>Cartão obrigatório</li>
           </ul>
         </article>
         <article class="cmp good">
-          <h3>Tudo no Promax Stream</h3>
-          <div class="big">a partir de R$ 12,33/mês</div>
+          <h3>Promax Stream</h3>
+          <p class="big">R$ 12,33/mês</p>
           <ul>
-            <li>TV ao vivo, filmes e séries no mesmo aplicativo</li>
-            <li>Um acesso, um Pix, um valor que cabe no bolso</li>
-            <li>Teste grátis de 4 horas antes de decidir</li>
-            <li>Sem fidelidade e sem cartão de crédito</li>
+            <li>TV ao vivo + filmes + séries juntos</li>
+            <li>100% no Pix</li>
+            <li>Sem fidelidade</li>
           </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Dobra 3: filmes e series -->
-  <section id="filmes">
-    <div class="wrap reveal">
-      <div class="sec-kicker">Sob demanda</div>
-      <h2>Filmes e séries para maratonar no seu ritmo</h2>
-      <p class="sub">Escolha o clima da noite, aperte o play e continue de onde parou. Categorias prontas para você achar rápido o que quer ver.</p>
-      <div class="cats" tabindex="0" aria-label="Categorias de filmes e séries">
-        <article class="cat">
-          <div class="art"><svg viewBox="0 0 168 118" role="img" aria-label="Categoria Ação"><rect width="168" height="118" fill="#12261c"/><circle cx="128" cy="28" r="34" fill="#22C55E" opacity=".35"/><path d="M28 86 L62 38 L86 70 L108 48 L146 86 Z" fill="#55C287"/><rect x="22" y="90" width="124" height="8" rx="4" fill="#0EA5E9" opacity=".7"/></svg></div>
-          <div class="meta"><h3>Ação</h3><p>Perseguições, adrenalina e noites que não param.</p></div>
-        </article>
-        <article class="cat">
-          <div class="art"><svg viewBox="0 0 168 118" role="img" aria-label="Categoria Comédia"><rect width="168" height="118" fill="#102033"/><circle cx="58" cy="52" r="22" fill="#0EA5E9"/><circle cx="110" cy="52" r="22" fill="#22C55E"/><path d="M50 78c12 14 56 14 68 0" stroke="#F8FAFC" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
-          <div class="meta"><h3>Comédia</h3><p>Leve, rápida e perfeita para desligar a cabeça.</p></div>
-        </article>
-        <article class="cat">
-          <div class="art"><svg viewBox="0 0 168 118" role="img" aria-label="Categoria Drama"><rect width="168" height="118" fill="#111827"/><rect x="24" y="22" width="120" height="74" rx="10" fill="#1e293b"/><circle cx="84" cy="52" r="16" fill="#94A3B8"/><path d="M52 86c10-16 54-16 64 0" fill="#64748b"/></svg></div>
-          <div class="meta"><h3>Drama</h3><p>Histórias que prendem do primeiro ao último episódio.</p></div>
-        </article>
-        <article class="cat">
-          <div class="art"><svg viewBox="0 0 168 118" role="img" aria-label="Categoria Suspense"><rect width="168" height="118" fill="#0b1220"/><path d="M84 18 L150 100 H18 Z" fill="#0EA5E9" opacity=".35"/><circle cx="84" cy="62" r="10" fill="#F8FAFC"/><rect x="80" y="74" width="8" height="16" rx="3" fill="#F8FAFC"/></svg></div>
-          <div class="meta"><h3>Suspense</h3><p>Tensão na medida para quem gosta de reviravolta.</p></div>
-        </article>
-        <article class="cat">
-          <div class="art"><svg viewBox="0 0 168 118" role="img" aria-label="Categoria Lançamentos"><rect width="168" height="118" fill="#12261c"/><rect x="30" y="24" width="108" height="70" rx="12" fill="#14532d"/><path d="M74 42 v34 L104 59 Z" fill="#22C55E"/><text x="84" y="108" text-anchor="middle" fill="#55C287" font-size="11" font-family="sans-serif">NOVO</text></svg></div>
-          <div class="meta"><h3>Lançamentos</h3><p>O que acabou de chegar para você ver primeiro.</p></div>
-        </article>
-        <article class="cat">
-          <div class="art"><svg viewBox="0 0 168 118" role="img" aria-label="Categoria Clássicos"><rect width="168" height="118" fill="#1c1917"/><rect x="26" y="28" width="36" height="62" rx="4" fill="#a8a29e"/><rect x="66" y="28" width="36" height="62" rx="4" fill="#d6d3d1"/><rect x="106" y="28" width="36" height="62" rx="4" fill="#78716c"/></svg></div>
-          <div class="meta"><h3>Clássicos</h3><p>Aqueles títulos que você revê sem cansar.</p></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Dobra 4: ao vivo, esportes e infantil -->
-  <section id="aovivo">
-    <div class="wrap reveal">
-      <div class="sec-kicker">Ao vivo</div>
-      <h2>Programação ao vivo, esportes e infantil</h2>
-      <p class="sub">Ligue a TV e entre no que está passando agora. Esportes, notícias, variedades e documentários, com guia de programação para você não perder o horário.</p>
-      <div class="live-grid">
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#22C55E" stroke-width="2"/><path d="M12 7v5l3 2" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Esportes ao vivo</h3><p>Acompanhe jogos e transmissões no momento em que acontecem, na tela grande.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="12" rx="2" stroke="#0EA5E9" stroke-width="2"/><path d="M8 21h8" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Notícias e variedades</h3><p>Jornal, programas e atrações do dia a dia, sem antena e sem complicação.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 19V7l7-3 7 3v12" stroke="#55C287" stroke-width="2"/><path d="M9 19v-6h6v6" stroke="#55C287" stroke-width="2"/></svg></div><h3>Documentários</h3><p>Natureza, história e ciência para assistir com calma, quando quiser.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#22C55E" stroke-width="2"/><path d="M7 9h10M7 13h6" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Guia de programação</h3><p>Veja o que está no ar e o que vem a seguir com o guia EPG na própria tela.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" fill="#0EA5E9"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Troca rápida</h3><p>Mude de conteúdo em segundos e volte para o ao vivo quando quiser.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M12 4v16" stroke="#55C287" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Um app, a casa toda</h3><p>Cada um escolhe o que quer ver, no aparelho que estiver mais perto.</p></article>
-      </div>
-      <div class="family">
-        <h3>Espaço infantil com controle dos pais</h3>
-        <p>Conteúdo para as crianças em um bloco dedicado, com controle parental para a família assistir com mais tranquilidade. Você decide o que entra na tela.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Dobra 5: multitelas -->
   <section id="telas">
-    <div class="wrap reveal">
-      <div class="sec-kicker">Onde assistir</div>
-      <h2>Assista onde quiser</h2>
-      <p class="sub">Smart TV, celular Android ou iOS, tablet, computador e TV Box. Sem antena, sem cabos e sem visita técnica. Roda liso na sua fibra.</p>
-      <div class="device-grid">
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="12" rx="2" stroke="#22C55E" stroke-width="2"/><path d="M8 21h8" stroke="#22C55E" stroke-width="2"/></svg></div><h3>Smart TV</h3><p>A sala vira cinema com o app na tela grande.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="8" y="3" width="8" height="18" rx="2" stroke="#0EA5E9" stroke-width="2"/></svg></div><h3>Celular</h3><p>Android e iOS para levar o Promax Stream no bolso.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="5" y="3" width="14" height="18" rx="2" stroke="#55C287" stroke-width="2"/></svg></div><h3>Tablet</h3><p>Tela maior para maratonar no sofá ou na cama.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="11" rx="2" stroke="#22C55E" stroke-width="2"/><path d="M2 19h20" stroke="#22C55E" stroke-width="2"/></svg></div><h3>Computador</h3><p>Abra no notebook e continue de onde parou.</p></article>
-        <article class="card"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="4" y="7" width="16" height="10" rx="2" stroke="#0EA5E9" stroke-width="2"/><circle cx="16" cy="12" r="1.5" fill="#0EA5E9"/></svg></div><h3>TV Box</h3><p>Transforme a TV comum em Smart TV em minutos.</p></article>
+    <div class="wrap telas-grid reveal">
+      <figure class="telas-foto">
+        <img src="{{BASE}}/static/img/multitelas.jpg?v={{VERSAO}}" width="1280" height="720" alt="Celular, tablet e Smart TV 4K exibindo a mesma cena">
+      </figure>
+      <div class="telas-copy">
+        <h2>Assista em qualquer tela</h2>
+        <p class="sub">O mesmo acesso na sala, no bolso ou no notebook. Sem antena, sem cabos, sem visita técnica. Ativação imediata.</p>
+        <ul class="devices">
+          <li>Smart TV</li>
+          <li>Celular</li>
+          <li>Tablet</li>
+          <li>Notebook</li>
+          <li>TV Box</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- Dobra 6: planos -->
   <section id="planos">
     <div class="wrap reveal">
-      <div class="sec-kicker">Planos</div>
-      <h2>Escolha o plano e ative no Pix</h2>
-      <p class="sub">Quanto mais meses você escolhe, maior o desconto. Teste 4 horas grátis antes de pagar.</p>
+      <h2>Planos e preços</h2>
+      <p class="sub">Quanto mais meses, maior o desconto. Sem fidelidade, sem cartão e teste grátis de 4h antes de pagar.</p>
       <div class="plans">
-        <article class="plan">
-          <h3>Mensal</h3>
-          <div class="por">R$ 24,90 <small>/mês</small></div>
-          <div class="eq">Sem fidelidade</div>
-          <ul>
-            <li>Pagamento no Pix</li>
-            <li>Sem cartão de crédito</li>
-            <li>Cancele quando quiser</li>
-            <li>TV ao vivo, filmes e séries</li>
-          </ul>
-          <a class="btn bo" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Promax%20Stream%20no%20Plano%20Mensal%20%28R%24%2024%2C90%2Fm%C3%AAs%20via%20Pix%29.">Assinar Mensal</a>
-        </article>
-        <article class="plan">
-          <h3>Semestral</h3>
-          <div class="de">De R$ 149,40</div>
-          <div class="por">R$ 97,90</div>
-          <div class="eq">R$ 16,32/mês</div>
-          <div class="off">34% OFF · Economia de R$ 51,50</div>
-          <ul>
-            <li>6 meses de acesso</li>
-            <li>Pagamento no Pix</li>
-            <li>Sem cartão de crédito</li>
-            <li>Sem fidelidade depois do período</li>
-          </ul>
-          <a class="btn bo" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Promax%20Stream%20no%20Plano%20Semestral%20%28R%24%2097%2C90%20via%20Pix%20-%2034%25%20OFF%29.">Assinar Semestral</a>
-        </article>
         <article class="plan pop">
           <div class="badge">MAIS ESCOLHIDO · 51% OFF</div>
           <h3>Anual</h3>
           <div class="de">De R$ 298,80</div>
-          <div class="por">R$ 147,90</div>
-          <div class="eq">R$ 12,33/mês</div>
-          <div class="off">51% OFF · Economia de R$ 150,90</div>
-          <ul>
-            <li>12 meses · mais de 6 meses de economia</li>
-            <li>O menor valor por mês</li>
-            <li>Pagamento no Pix</li>
-            <li>Sem cartão de crédito</li>
-          </ul>
+          <div class="por"><small>por</small> R$ 147,90</div>
+          <div class="eq">R$ 12,33/mês · 51% OFF</div>
+          <div class="off">Economia de R$ 150,90</div>
           <a class="btn bp" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Promax%20Stream%20no%20Plano%20Anual%20%28R%24%20147%2C90%20via%20Pix%20-%2051%25%20OFF%29.">Assinar Anual</a>
         </article>
+        <article class="plan">
+          <h3>Semestral</h3>
+          <div class="off">34% OFF</div>
+          <div class="de">De R$ 149,40</div>
+          <div class="por"><small>por</small> R$ 97,90</div>
+          <div class="eq">R$ 16,32/mês</div>
+          <div class="off">Economia de R$ 51,50</div>
+          <a class="btn bo" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Promax%20Stream%20no%20Plano%20Semestral%20%28R%24%2097%2C90%20via%20Pix%20-%2034%25%20OFF%29.">Assinar Semestral</a>
+        </article>
+        <article class="plan">
+          <h3>Mensal</h3>
+          <div class="por">R$ 24,90 <small>/mês</small></div>
+          <div class="eq">Sem fidelidade</div>
+          <a class="btn bo" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Promax%20Stream%20no%20Plano%20Mensal%20%28R%24%2024%2C90%2Fm%C3%AAs%20via%20Pix%29.">Assinar Mensal</a>
+        </article>
       </div>
-      <p class="plan-note">Quanto mais meses você escolhe, maior o desconto. Sem fidelidade, sem cartão de crédito e com teste gratuito de 4 horas antes de pagar.</p>
+      <p class="plan-note">Quanto mais meses, maior o desconto. Sem fidelidade, sem cartão e teste grátis de 4h antes de pagar.</p>
     </div>
   </section>
 
-  <!-- Dobra 7: passos, FAQ e fechamento -->
   <section id="ativar">
     <div class="wrap reveal">
-      <div class="sec-kicker">Como ativar</div>
-      <h2>Ative em 3 passos</h2>
-      <p class="sub">Do WhatsApp até o play na sua TV. Sem visita técnica e sem cartão.</p>
+      <h2>Como ativar</h2>
+      <p class="sub">Três passos curtos, do WhatsApp ao play.</p>
       <div class="steps">
-        <article class="card step"><h3>Peça seu teste grátis de 4h no WhatsApp</h3><p>Toque no botão, envie a mensagem e receba o acesso para experimentar.</p></article>
-        <article class="card step"><h3>Teste na sua TV ou celular</h3><p>Abra o Promax Stream, veja o ao vivo, um filme ou uma série e sinta a diferença.</p></article>
-        <article class="card step"><h3>Escolha seu plano e ative no Pix na hora</h3><p>Gostou? Pague no Pix e continue assistindo. Sem cartão de crédito.</p></article>
+        <article class="card step">
+          <h3>Peça o teste de 4h</h3>
+          <p>Toque no botão e envie a mensagem no WhatsApp.</p>
+        </article>
+        <article class="card step">
+          <h3>Assista na sua tela</h3>
+          <p>Abra o app na TV, no celular ou no notebook.</p>
+        </article>
+        <article class="card step">
+          <h3>Ative no Pix</h3>
+          <p>Gostou? Escolha o plano e pague sem cartão.</p>
+        </article>
       </div>
     </div>
   </section>
 
   <section id="faq">
     <div class="wrap reveal">
-      <div class="sec-kicker">Dúvidas</div>
       <h2>Perguntas frequentes</h2>
-      <p class="sub">Respostas diretas para você decidir com segurança.</p>
       <div class="faq">
         <details open>
           <summary>Como funciona o teste de 4 horas?</summary>
-          <p>Você pede o teste no WhatsApp, recebe o acesso e usa o Promax Stream por 4 horas na sua TV ou no celular. Se gostar, escolhe o plano e ativa no Pix. Se não gostar, não paga nada.</p>
+          <p>Você pede no WhatsApp, recebe o acesso e usa por 4 horas. Se gostar, ativa no Pix. Se não gostar, não paga nada.</p>
         </details>
         <details>
-          <summary>Quais aparelhos são compatíveis?</summary>
-          <p>Smart TV, celular Android e iOS, tablet, computador e TV Box. A ideia é assistir no aparelho que você já tem em casa.</p>
+          <summary>Quais aparelhos funcionam?</summary>
+          <p>Smart TV, celular, tablet, notebook e TV Box.</p>
         </details>
         <details>
-          <summary>Precisa de cartão de crédito?</summary>
-          <p>Não. O pagamento é 100% no Pix. Você não cadastra cartão para testar nem para assinar.</p>
+          <summary>Precisa de cartão?</summary>
+          <p>Não. O pagamento é 100% no Pix, no teste e na assinatura.</p>
         </details>
         <details>
           <summary>Tem fidelidade?</summary>
-          <p>Não. Você escolhe mensal, semestral ou anual e não fica preso a multa de fidelidade.</p>
+          <p>Não. Mensal, semestral ou anual, sem multa de fidelidade.</p>
         </details>
         <details>
-          <summary>Como faço para cancelar?</summary>
-          <p>É só chamar no WhatsApp e pedir o cancelamento. No plano mensal, você não renova o próximo ciclo. Sem burocracia e sem cartão para estornar.</p>
-        </details>
-        <details>
-          <summary>Como funciona o Pix?</summary>
-          <p>Depois de escolher o plano, você recebe a chave ou o QR Code no WhatsApp, paga no app do banco e a ativação segue na hora.</p>
+          <summary>Como cancelo?</summary>
+          <p>É só chamar no WhatsApp. No mensal, você não renova o próximo ciclo.</p>
         </details>
       </div>
       <div class="final">
-        <h2>Teste 4 horas grátis e decida depois</h2>
-        <p>TV ao vivo, filmes e séries em um só app, a partir de R$ 12,33/mês.</p>
+        <h2>Teste 4 horas grátis</h2>
+        <p>TV ao vivo, filmes e séries em um só app.</p>
         <a class="btn bp" href="https://wa.me/5531953480200?text=Ol%C3%A1%21%20Quero%20ativar%20meu%20teste%20gratuito%20de%204%20horas%20do%20Promax%20Stream.">Testar Grátis por 4 Horas</a>
       </div>
     </div>
@@ -289,8 +224,8 @@
 <footer>
   <div class="wrap foot-grid">
     <div>
-      <strong style="color:#F8FAFC">Promax Stream</strong>
-      <p>TV ao vivo, filmes e séries em um só app. Atendimento pelo WhatsApp +55 31 95348-0200.</p>
+      <strong>Promax Stream</strong>
+      <p>TV ao vivo, filmes e séries em um só app. WhatsApp +55 31 95348-0200.</p>
       <p>Razão social: <span class="ph">[RAZÃO SOCIAL A CONFIRMAR]</span><br>
       CNPJ: <span class="ph">[CNPJ A CONFIRMAR]</span><br>
       Cidade: <span class="ph">[CIDADE/UF A CONFIRMAR]</span></p>
@@ -303,7 +238,6 @@
       </div>
       <p id="privacidade">Política de privacidade: <span class="ph">[TEXTO E LINK A CONFIRMAR COM O CLIENTE]</span></p>
       <p id="termos">Termos de uso: <span class="ph">[TEXTO E LINK A CONFIRMAR COM O CLIENTE]</span></p>
-      <p>Página de demonstração para atendimento pós-venda. Conteúdo institucional será atualizado após aprovação.</p>
     </div>
   </div>
 </footer>
