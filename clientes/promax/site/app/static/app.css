@@ -537,3 +537,5 @@ footer p{margin:8px 0 0}
 @media (min-width:760px){
   .eco-simples{padding:40px 36px 34px}
 }
+
+.plan-feats{margin:8px auto 0;text-align:center;color:var(--muted);font-size:13px;line-height:1.5}
