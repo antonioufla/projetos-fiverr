@@ -362,8 +362,13 @@ footer{
 footer strong{color:#F8FAFC}
 footer p{margin:8px 0 0}
 .foot-legal{line-height:1.55}
-.foot-links{display:flex;flex-wrap:wrap;gap:12px 16px}
-.foot-links a{color:var(--green2);text-decoration:none;font-weight:700}
+.tel{white-space:nowrap}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 16px}
+.foot-links a{
+  display:inline-flex;align-items:center;
+  min-height:44px;padding:8px 0;
+  color:var(--green2);text-decoration:none;font-weight:700;
+}
 .foot-links a:hover{color:#fff}
 
 .legal{padding:28px 0 12px}
