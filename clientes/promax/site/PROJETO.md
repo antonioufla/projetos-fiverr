@@ -20,5 +20,7 @@ Cada card de `/ads` mostra texto principal, título, descrição, CTA, destino e
 ## Páginas legais e rodapé
 Páginas enxutas em `/privacidade` e `/termos` (também `/privacidade.html` e `/termos.html`),
 com o mesmo tema da landing e `noindex, nofollow`. Textos em `app/privacidade.html` e
-`app/termos.html`, fáceis de editar. Rodapé com dados de exemplo (razão social e CNPJ)
-para o cliente avaliar o layout antes de informar os dados oficiais.
+`app/termos.html`, fáceis de editar. Rodapé de todas as páginas com os dados oficiais da operadora
+(MASTER-TV VIDEO CABO LTDA, CNPJ 71.144.083/0003-00, Divinópolis/MG) e links para Termos de Uso,
+Privacidade e Cancelamento e reembolso (`/termos#cancelamento`). Abaixo dos planos, linha
+"Pagamento via Pix para MASTER-TV VIDEO CABO LTDA, sem cartão de crédito e sem fidelidade."
