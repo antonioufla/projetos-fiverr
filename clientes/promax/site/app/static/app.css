@@ -119,6 +119,7 @@ h2{margin:0 0 8px;font-size:clamp(24px,6vw,38px);letter-spacing:-.035em;line-hei
 .sub{margin:0 0 20px;color:var(--muted);font-size:16px}
 
 #catalogo{padding-bottom:28px}
+#economia{padding-bottom:108px}
 #planos{padding-bottom:108px}
 .posters{
   display:flex;gap:12px;
@@ -152,21 +153,124 @@ h2{margin:0 0 8px;font-size:clamp(24px,6vw,38px);letter-spacing:-.035em;line-hei
 .poster h3{margin:0;font-size:16px;letter-spacing:-.02em}
 .poster p{margin:2px 0 0;color:#E2E8F0;font-size:12px;font-weight:600}
 
-.compare{display:grid;gap:12px}
-.cmp{
-  background:linear-gradient(180deg,rgba(17,24,39,.96),rgba(13,21,38,.96));
-  border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+.eco-card{
+  overflow:hidden;
+  border-radius:22px;
+  border:1px solid rgba(148,163,184,.18);
+  box-shadow:var(--shadow);
+  background:var(--card);
 }
-.cmp.bad{border-color:rgba(248,113,113,.25)}
-.cmp.good{border-color:rgba(34,197,94,.4);box-shadow:0 0 0 1px rgba(34,197,94,.12),var(--shadow)}
-.cmp h3{margin:0 0 8px;font-size:18px}
-.cmp .big{margin:0;font-size:26px;font-weight:800;letter-spacing:-.04em;line-height:1.15}
-.cmp.bad .big{color:#fca5a5}
-.cmp.good .big{color:var(--green)}
-.cmp ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--muted);font-size:15px}
-.cmp li{padding-left:22px;position:relative}
-.cmp.bad li:before{content:"–";position:absolute;left:0;color:#f87171;font-weight:800}
-.cmp.good li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.eco-hoje{
+  padding:20px 18px 18px;
+  background:
+    linear-gradient(180deg,rgba(136,19,55,.38),rgba(76,5,25,.2) 46%,rgba(17,24,39,.96));
+}
+.eco-label{
+  margin:0 0 12px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.12em;
+  color:#fda4af;
+}
+.eco-depois .eco-label{color:#86efac}
+.eco-list{
+  margin:0;padding:0;list-style:none;
+  display:grid;gap:0;
+}
+.eco-list li{
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding:10px 0;
+  border-bottom:1px solid rgba(251,113,133,.16);
+  font-size:15px;
+}
+.eco-list li:first-child{padding-top:0}
+.eco-list li span{color:#F8FAFC;font-weight:650}
+.eco-list li b{color:#fecdd3;font-weight:800;white-space:nowrap}
+.eco-total{
+  margin-top:14px;
+  padding:12px 12px 11px;
+  border-radius:14px;
+  background:rgba(136,19,55,.28);
+  border:1px solid rgba(251,113,133,.28);
+}
+.eco-total-row{
+  margin:0;
+  display:flex;justify-content:space-between;align-items:baseline;gap:10px;
+  font-size:16px;font-weight:800;
+}
+.eco-total-row s{
+  color:#fda4af;
+  text-decoration-thickness:2px;
+}
+.eco-total-row s b{
+  font-size:22px;
+  letter-spacing:-.03em;
+}
+.eco-total-note{
+  margin:6px 0 0;
+  color:#fecdd3;
+  font-size:13px;
+  line-height:1.4;
+}
+.eco-switch{
+  margin:0;
+  display:grid;
+  place-items:center;
+  padding:12px 14px;
+  background:#0b1220;
+  border-top:1px solid rgba(251,113,133,.18);
+  border-bottom:1px solid rgba(34,197,94,.24);
+}
+.eco-switch span{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  max-width:100%;
+  padding:8px 14px;
+  border-radius:999px;
+  background:linear-gradient(180deg,#166534,#052e16);
+  border:1px solid rgba(34,197,94,.5);
+  color:#bbf7d0;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.06em;
+  text-align:center;
+}
+.eco-depois{
+  padding:20px 18px 18px;
+  background:linear-gradient(180deg,#12261c,#0d1a14 48%,#111827);
+}
+.eco-preco{
+  margin:0;
+  font-size:42px;
+  font-weight:800;
+  letter-spacing:-.045em;
+  color:var(--green);
+  line-height:1;
+}
+.eco-plano{
+  margin:8px 0 0;
+  color:#D1FAE5;
+  font-size:14px;
+  font-weight:700;
+}
+.eco-punch{
+  margin:12px 0 0;
+  color:#E2E8F0;
+  font-size:15px;
+  line-height:1.45;
+}
+.eco-checks{
+  margin:14px 0 16px;
+  padding:0;
+  list-style:none;
+  display:grid;
+  gap:8px;
+  color:#D1FAE5;
+  font-size:14.5px;
+  font-weight:700;
+}
+.eco-cta{width:100%}
 
 .telas-grid{display:grid;gap:18px}
 .telas-foto{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
@@ -286,6 +390,7 @@ footer strong{color:#F8FAFC}
   .hero-trust{font-size:14px}
   .valor{font-size:17px;max-width:46ch}
   #catalogo{padding-bottom:40px}
+  #economia{padding-bottom:72px}
   #planos{padding-bottom:72px}
   .posters{padding-bottom:8px}
   .posters{
@@ -297,7 +402,10 @@ footer strong{color:#F8FAFC}
     margin:0 auto;
   }
   .poster{flex:none;width:auto}
-  .compare,.plans,.steps{grid-template-columns:repeat(2,1fr)}
+  .plans,.steps{grid-template-columns:repeat(2,1fr)}
+  #economia .eco-card{max-width:640px;margin:0 auto}
+  .eco-hoje,.eco-depois{padding:24px 24px 22px}
+  .eco-preco{font-size:48px}
   .plans{
     grid-template-columns:repeat(3,1fr);
     align-items:stretch;
