@@ -14,9 +14,10 @@
     "creditos_videos_ugc": 210,
     "creditos_videos_narrados": 0,
     "creditos_total_gasto": 480,
-    "saldo_kie_restante": 142.72,
+    "saldo_kie_restante": 52.72,
     "creditos_correcoes_vid02_vid03": 105,
-    "nota_creditos": "Lote inicial 375 créditos (270 imagens + 105 UGC). Correções: VID-02 regerado 1x (35) e VID-03 regerado 2x (70) = 105. Total 480. Saldo ao vivo 142,72."
+    "nota_creditos": "Lote inicial 375 créditos (270 imagens + 105 UGC). Correções: VID-02 regerado 1x (35) e VID-03 regerado 2x (70) = 105. Total 480. Saldo ao vivo 142,72. Revisão de aparelhos (24/12): 4 cenas novas nano-banana-pro (IMG-03, IMG-04, IMG-09, IMG-10) = 72, mais 1 tarefa da IMG-10 que expirou e foi cobrada (18) = 90. IMG-08 refeita com o fundo limpo (0). VID-04 e VID-05 remontados localmente (0). Saldo ao vivo 52,72.",
+    "creditos_correcoes_aparelhos": 90
   },
   "itens": [
     {
@@ -39,7 +40,7 @@
       "task_id": "f0fa8c0205db59c120b06098b76e3831",
       "creditos": 18,
       "angulo": "Cinema em casa / noite de filme",
-      "texto_principal": "Noite de filme sem sair de casa? 🍿\nNo Promax Stream você assiste à sua série favorita no conforto do sofá, com TV ao vivo, filmes, séries e esportes num só app.\nFunciona na Smart TV, TV Box, celular e computador.\nPeça agora seu teste grátis de 4 horas, na hora, sem cartão de crédito. É só chamar no WhatsApp! 👇",
+      "texto_principal": "Noite de filme sem sair de casa? 🍿\nNo Promax Stream você assiste à sua série favorita no conforto do sofá, com TV ao vivo, filmes, séries e esportes num só app.\nFunciona na sua Smart TV ou TV Box, pelo aplicativo Promax.\nPeça agora seu teste grátis de 4 horas, na hora, sem cartão de crédito. É só chamar no WhatsApp! 👇",
       "titulo_anuncio": "Teste grátis 4h sem cartão",
       "descricao_anuncio": "Cinema em casa num só app",
       "cta_meta": "Enviar mensagem no WhatsApp",
@@ -96,25 +97,25 @@
       "id": "IMG-03",
       "tipo": "imagem",
       "subtipo": "Feed 4:5",
-      "titulo": "Tudo em um só app",
+      "titulo": "Tudo em um só app na sua TV",
       "etapa_funil": "Meio",
       "arquivo": "images/img-03.jpg",
       "resolucao": "1080x1350",
-      "tamanho_kb": 157,
-      "copy_ou_fala": "TV ao vivo, filmes, séries e esportes — Na sua Smart TV e no seu celular",
-      "headline": "TV ao vivo, filmes, séries e esportes",
+      "tamanho_kb": 164,
+      "copy_ou_fala": "Tudo em um só app na sua TV — Filmes, séries, canais ao vivo e esportes",
+      "headline": "Tudo em um só app na sua TV",
       "subtitulos": [
-        "Na sua Smart TV e no seu celular"
+        "Filmes, séries, canais ao vivo e esportes"
       ],
-      "legenda_post": "TV ao vivo, filmes, séries e esportes: tudo em um só app, na Smart TV e no celular. 📺📱 Promax Stream a partir de R$ 9,90/mês no plano anual. Peça seu teste grátis de 4 horas no WhatsApp: https://wa.me/5531953480200",
+      "legenda_post": "Filmes, séries, canais ao vivo, esportes e programação infantil em um só app na sua Smart TV ou TV Box. 📺 Promax Stream a partir de R$ 9,90/mês no plano anual. Peça seu teste grátis de 4 horas no WhatsApp: https://wa.me/5531953480200",
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
-      "task_id": "5f9fe604fb3161cb279858fddee520a5",
+      "task_id": "f2b181d8894de814e21859acdaf93f55",
       "creditos": 18,
-      "angulo": "Tudo em um só app, na Smart TV e no celular",
-      "texto_principal": "TV ao vivo, filmes, séries e esportes: tudo em um só app. 📺\nNo Promax Stream você encontra tudo isso na sua Smart TV e no seu celular, sem precisar ficar pulando de aplicativo em aplicativo.\nA partir de R$ 9,90/mês no plano anual, 100% Pix e sem fidelidade.\nVeja como funciona e comece pelo teste grátis de 4 horas. 👇",
-      "titulo_anuncio": "Tudo em um só app",
-      "descricao_anuncio": "Na sua Smart TV e no seu celular",
+      "angulo": "Tudo em um só app na TV da sala",
+      "texto_principal": "Filmes, séries, canais ao vivo, esportes e programação infantil em um só app na sua Smart TV ou TV Box. Teste grátis de 4 horas, sem cartão e sem compromisso.",
+      "titulo_anuncio": "Tudo em um só app na sua TV",
+      "descricao_anuncio": "Na sua Smart TV ou TV Box",
       "cta_meta": "Saiba mais",
       "objetivo_campanha": "Tráfego — Landing Page",
       "destino": "https://promax.viralmedia.vip",
@@ -125,43 +126,43 @@
         "2. No anúncio, envie a peça IMG-03 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Saiba mais\".",
         "4. Adicione UTM na URL, se usar rastreamento (ex.: ?utm_source=meta&utm_content=img-03), sem mudar a página de destino.",
-        "5. Mantenha o ângulo \"tudo em um só app / Smart TV e celular\". Não acrescente relação de canais nem nomes de conteúdos específicos. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+        "5. Mantenha o ângulo \"tudo em um só app na TV da sala\". Não acrescente relação de canais nem nomes de conteúdos específicos. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
       ]
     },
     {
       "id": "IMG-04",
       "tipo": "imagem",
       "subtipo": "Feed 4:5",
-      "titulo": "Multitelas: TV, celular e tablet",
+      "titulo": "Até 3 TVs ao mesmo tempo",
       "etapa_funil": "Meio",
       "arquivo": "images/img-04.jpg",
       "resolucao": "1080x1350",
-      "tamanho_kb": 200,
-      "copy_ou_fala": "Na TV, no celular ou no tablet — O mesmo app em todos os seus aparelhos",
-      "headline": "Na TV, no celular ou no tablet",
+      "tamanho_kb": 238,
+      "copy_ou_fala": "Até 3 TVs ao mesmo tempo — Em Smart TVs e TV Boxes da sua casa",
+      "headline": "Até 3 TVs ao mesmo tempo",
       "subtitulos": [
-        "O mesmo app em todos os seus aparelhos"
+        "Em Smart TVs e TV Boxes da sua casa"
       ],
-      "legenda_post": "Comece na TV da sala e continue no celular. 📲 O Promax Stream funciona na Smart TV, no celular e no tablet. Teste grátis por 4 horas, sem cartão: WhatsApp +55 31 95348-0200",
+      "legenda_post": "Use o Promax Stream em até 3 telas ao mesmo tempo, em Smart TVs e TV Boxes da sua casa. 📺 Teste grátis por 4 horas, sem cartão: WhatsApp +55 31 95348-0200",
       "cta": "TESTAR GRÁTIS POR 4H",
       "modelo_api": "nano-banana-pro",
-      "task_id": "e802971f1764fb1cafa0e5feb30599f3",
+      "task_id": "0a3f013e54435a7607cc43f8fed9b390",
       "creditos": 18,
-      "angulo": "Multitelas: TV, celular e tablet",
-      "texto_principal": "Comece na TV da sala e continue no celular. 📲\nO Promax Stream é o mesmo app na TV, no celular, no tablet e no computador: cada um da família assiste do seu jeito.\nSem cartão de crédito e sem fidelidade.\nTeste grátis por 4 horas, liberado na hora pelo WhatsApp. Chame agora! 👇",
-      "titulo_anuncio": "Na TV, no celular ou no tablet",
+      "angulo": "Até 3 TVs da casa ao mesmo tempo",
+      "texto_principal": "Use o Promax Stream em até 3 telas ao mesmo tempo, em Smart TVs e TV Boxes da sua casa. Teste grátis de 4 horas, sem cartão e sem fidelidade.",
+      "titulo_anuncio": "Até 3 TVs ao mesmo tempo",
       "descricao_anuncio": "Teste grátis 4h, sem cartão",
       "cta_meta": "Enviar mensagem no WhatsApp",
       "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
-      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-04 (TV, celular e tablet) e quero testar o Promax Stream grátis por 4 horas.",
-      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-04%20%28TV%2C%20celular%20e%20tablet%29%20e%20quero%20testar%20o%20Promax%20Stream%20gr%C3%A1tis%20por%204%20horas.",
+      "mensagem_whatsapp": "Olá! Vi o anúncio IMG-04 (até 3 TVs ao mesmo tempo) e quero testar o Promax Stream grátis por 4 horas.",
+      "destino": "https://wa.me/5531953480200?text=Ol%C3%A1%21%20Vi%20o%20an%C3%BAncio%20IMG-04%20%28at%C3%A9%203%20TVs%20ao%20mesmo%20tempo%29%20e%20quero%20testar%20o%20Promax%20Stream%20gr%C3%A1tis%20por%204%20horas.",
       "posicionamento": "Feed Instagram e Facebook (4:5)",
       "passo_a_passo": [
         "1. No Gerenciador de Anúncios, crie a campanha com objetivo \"Engajamento — Mensagens (WhatsApp)\" e destino WhatsApp (+55 31 95348-0200).",
         "2. No anúncio, envie a peça IMG-04 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
         "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
-        "5. Mantenha o ângulo \"multitelas\". Se citar aparelhos, use apenas Smart TV, TV Box, celular, tablet e computador. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+        "5. Mantenha o ângulo \"até 3 TVs ao mesmo tempo\". Se citar aparelhos, use apenas Smart TV e TV Box (pelo aplicativo Promax). Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
       ]
     },
     {
@@ -259,8 +260,8 @@
       "task_id": "253a3fc7e5dbeda813207c6a095601ba",
       "creditos": 18,
       "angulo": "Teste grátis de 4 horas na hora",
-      "texto_principal": "Quer ver funcionando antes de assinar? ⏱️\nPeça seu teste grátis de 4 horas do Promax Stream: liberação na hora, sem cartão de crédito, sem fidelidade e sem burocracia.\nVocê testa na sua TV ou no celular e só decide depois.\nÉ só chamar no WhatsApp e pedir o seu teste! 👇",
-      "titulo_anuncio": "Teste grátis de 4 horas na hora",
+      "texto_principal": "Quer ver funcionando antes de assinar? ⏱️\nPeça seu teste grátis de 4 horas do Promax Stream: liberação na hora, sem cartão de crédito, sem fidelidade e sem burocracia.\nVocê testa na sua Smart TV ou TV Box, sem cartão e sem compromisso.\nÉ só chamar no WhatsApp e pedir o seu teste! 👇",
+      "titulo_anuncio": "Teste grátis de 4 horas na sua TV",
       "descricao_anuncio": "Sem cartão, sem fidelidade, sem burocracia",
       "cta_meta": "Enviar mensagem no WhatsApp",
       "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
@@ -283,12 +284,12 @@
       "etapa_funil": "Fundo",
       "arquivo": "images/img-08.jpg",
       "resolucao": "1080x1350",
-      "tamanho_kb": 173,
-      "copy_ou_fala": "R$ 9,90/mês — 12 meses por R$ 118,80 no Pix · Economize R$ 120 em relação ao plano mensal",
+      "tamanho_kb": 163,
+      "copy_ou_fala": "R$ 9,90/mês — 12 meses por R$ 118,80 no Pix · Economize R$ 120 por ano em relação ao plano mensal",
       "headline": "R$ 9,90/mês",
       "subtitulos": [
         "12 meses por R$ 118,80 no Pix",
-        "Economize R$ 120 em relação ao plano mensal"
+        "Economize R$ 120 por ano em relação ao plano mensal"
       ],
       "legenda_post": "Entretenimento completo por R$ 9,90/mês no plano anual. 💚 São 12 meses por R$ 118,80 no Pix, com economia de R$ 120 em relação ao mensal. TV ao vivo, filmes, séries e esportes no Promax Stream. Teste grátis de 4 horas: +55 31 95348-0200",
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
@@ -320,7 +321,7 @@
       "etapa_funil": "Remarketing",
       "arquivo": "images/img-09.jpg",
       "resolucao": "1080x1350",
-      "tamanho_kb": 201,
+      "tamanho_kb": 194,
       "copy_ou_fala": "Sem fidelidade. Sem cartão. Sem burocracia. — Pagamento 100% Pix · Teste grátis de 4 horas antes de decidir",
       "headline": "Sem fidelidade. Sem cartão. Sem burocracia.",
       "subtitulos": [
@@ -330,7 +331,7 @@
       "legenda_post": "Ainda com dúvida? No Promax Stream não tem fidelidade, não pede cartão de crédito e não tem burocracia: é 100% Pix. E você pode testar grátis por 4 horas antes de decidir. Fale com a gente no WhatsApp: https://wa.me/5531953480200",
       "cta": "QUERO TESTAR AGORA",
       "modelo_api": "nano-banana-pro",
-      "task_id": "c268867840773e559a22dc908369c746",
+      "task_id": "1d652c6dd328485fb290ee1603e58d53",
       "creditos": 18,
       "angulo": "Remarketing: sem fidelidade, sem cartão, sem burocracia",
       "texto_principal": "Ainda com dúvida? Então veja isto:\nNo Promax Stream não tem fidelidade, não pede cartão de crédito e não tem burocracia. O pagamento é 100% Pix.\nE você pode testar grátis por 4 horas antes de decidir, com liberação na hora.\nFale com a gente no WhatsApp e tire suas dúvidas! 👇",
@@ -353,25 +354,25 @@
       "id": "IMG-10",
       "tipo": "imagem",
       "subtipo": "Feed 4:5",
-      "titulo": "Como funciona o teste em 3 passos",
+      "titulo": "Teste na sua TV em 3 passos",
       "etapa_funil": "Remarketing",
       "arquivo": "images/img-10.jpg",
       "resolucao": "1080x1350",
-      "tamanho_kb": 160,
-      "copy_ou_fala": "Como funciona o teste de 4 horas — 1. Chame no WhatsApp · 2. Receba a liberação na hora · 3. Teste na sua TV ou no celular",
-      "headline": "Como funciona o teste de 4 horas",
+      "tamanho_kb": 148,
+      "copy_ou_fala": "Teste na sua TV em 3 passos — 1. Chame no WhatsApp · 2. Receba a liberação na hora · 3. Teste na sua Smart TV ou TV Box",
+      "headline": "Teste na sua TV em 3 passos",
       "subtitulos": [
         "1. Chame no WhatsApp",
         "2. Receba a liberação na hora",
-        "3. Teste na sua TV ou no celular"
+        "3. Teste na sua Smart TV ou TV Box"
       ],
-      "legenda_post": "Testar é fácil: 1) chame no WhatsApp, 2) receba a liberação na hora, 3) teste na sua TV ou no celular por 4 horas grátis. Promax Stream, 100% Pix e sem cartão. WhatsApp +55 31 95348-0200",
+      "legenda_post": "Testar é fácil: 1) chame no WhatsApp, 2) receba a liberação na hora, 3) teste na sua Smart TV ou TV Box por 4 horas grátis. Promax Stream, 100% Pix e sem cartão. WhatsApp +55 31 95348-0200",
       "cta": "CHAMAR NO WHATSAPP",
       "modelo_api": "nano-banana-pro",
-      "task_id": "7943b51733f369b74094ab6cd63882d1",
+      "task_id": "bd2dcee284569537477e0afaf14d3933",
       "creditos": 18,
-      "angulo": "Remarketing: como funciona o teste em 3 passos",
-      "texto_principal": "Testar o Promax Stream é fácil, em 3 passos:\n1️⃣ Chame no WhatsApp\n2️⃣ Receba a liberação na hora\n3️⃣ Teste na sua TV ou no celular por 4 horas grátis\nSem cartão de crédito, 100% Pix e sem fidelidade.\nToque no botão e comece pelo passo 1! 👇",
+      "angulo": "Teste em 3 passos na TV",
+      "texto_principal": "Você testa na sua Smart TV ou TV Box, sem pagar nada antes. Peça pelo WhatsApp e receba a liberação do teste grátis de 4 horas.",
       "titulo_anuncio": "Teste em 3 passos pelo WhatsApp",
       "descricao_anuncio": "4 horas grátis, liberação na hora",
       "cta_meta": "Enviar mensagem no WhatsApp",
@@ -384,7 +385,7 @@
         "2. No anúncio, envie a peça IMG-10 (Feed Instagram e Facebook (4:5)) sem recortar; confira se textos e CTA da arte ficaram dentro da área segura.",
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
         "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
-        "5. Mantenha os 3 passos na mesma ordem da arte (WhatsApp → liberação na hora → testar na TV ou no celular). Use público de remarketing. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
+        "5. Mantenha os 3 passos na mesma ordem da arte (WhatsApp → liberação na hora → testar na Smart TV ou TV Box). Use público de remarketing. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
       ]
     },
     {
@@ -437,13 +438,13 @@
       "subtitulos": [
         "Filmes, séries e conteúdo para todas as idades num só app"
       ],
-      "legenda_post": "Fim de semana combina com filme em família! 👨‍👩‍👧 No Promax Stream tem filmes, séries, TV ao vivo e esportes para todo mundo, na TV e no celular. Teste grátis de 4 horas: https://wa.me/5531953480200",
+      "legenda_post": "Fim de semana combina com filme em família! 👨‍👩‍👧 No Promax Stream tem filmes, séries, TV ao vivo e esportes para todo mundo, na sua Smart TV ou TV Box, do seu jeito. Teste grátis de 4 horas: https://wa.me/5531953480200",
       "cta": "TESTAR GRÁTIS POR 4H",
       "modelo_api": "nano-banana-pro",
       "task_id": "9a2d8382875c7ea8f9400421559e4924",
       "creditos": 18,
       "angulo": "Família reunida no fim de semana",
-      "texto_principal": "Fim de semana combina com filme em família! 👨‍👩‍👧\nNo Promax Stream tem filmes, séries, TV ao vivo, esportes e programação infantil para todas as idades, num só app, na TV e no celular.\nSem cartão de crédito e sem fidelidade.\nTeste grátis por 4 horas: chame no WhatsApp! 👇",
+      "texto_principal": "Fim de semana combina com filme em família! 👨‍👩‍👧\nNo Promax Stream tem filmes, séries, TV ao vivo, esportes e programação infantil para todas as idades, num só app. Você assiste na sua Smart TV ou TV Box, do seu jeito.\nSem cartão de crédito e sem fidelidade.\nTeste grátis por 4 horas: chame no WhatsApp! 👇",
       "titulo_anuncio": "Fim de semana de filme em família",
       "descricao_anuncio": "Para todas as idades, num só app",
       "cta_meta": "Saiba mais",
@@ -600,7 +601,8 @@
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
         "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
         "5. Mantenha o ângulo \"cansou de pagar vários apps / filmes e séries sem sair de casa\". Envie o MP4 original e escolha uma capa em que a pessoa e a legenda estejam visíveis. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
-      ]
+      ],
+      "headline": "Filmes e séries sem sair de casa"
     },
     {
       "id": "VID-02",
@@ -637,7 +639,8 @@
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
         "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
         "5. Mantenha o ângulo \"cansei de pagar caro todo mês\". Não troque a fala nem as legendas do vídeo; se precisar de nova versão, mantenha a frase \"Teste quatro horas sem pagar\". Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
-      ]
+      ],
+      "headline": "Tudo num app só por R$ 9,90/mês"
     },
     {
       "id": "VID-03",
@@ -648,14 +651,14 @@
       "arquivo": "videos/vid-03.mp4",
       "resolucao": "1080x1920",
       "duracao_s": 8.95,
-      "tamanho_kb": 4925.7,
+      "tamanho_kb": 4926,
       "copy_ou_fala": "No Promax Stream o teste é sem cartão, cem por cento no Pix e sem fidelidade. Chama no WhatsApp!",
       "legenda_post": "No Promax Stream o teste é sem cartão, 100% no Pix e sem fidelidade. 💚 Chama no WhatsApp e libere seu teste grátis de 4 horas: +55 31 95348-0200",
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "veo-3-1 (veo3_lite)",
       "task_id": "7409a7c8c3d633cd0fe252b744bf3eea",
       "creditos": 105,
-      "revisao": "Regerado após a revisão apontar borrão do delogo e leve corte de áudio. 1ª regeração (task 6660aca51ad37018303b543cec11ad14) trouxe um celular em tripé no primeiro plano cobrindo a área das legendas e foi descartada. 2ª regeração usada: parede lisa, sem TV, sem telas, sem delogo. O clipe mudava de cena a partir de 7,75 s para um trecho com texto '9/16'; esse final foi substituído congelando o último quadro limpo (7,70 s) até 8,00 s, sem alterar o áudio. Fade-out de 0,15 s antes da cartela CTA. Whisper medium: fala completa e fiel.",
+      "revisao": "Regerado após a revisão apontar borrão do delogo e leve corte de áudio. 1ª regeração (task 6660aca51ad37018303b543cec11ad14) trouxe um aparelho em tripé no primeiro plano cobrindo a área das legendas e foi descartada. 2ª regeração usada: parede lisa, sem TV, sem telas, sem delogo. O clipe mudava de cena a partir de 7,75 s para um trecho com texto '9/16'; esse final foi substituído congelando o último quadro limpo (7,70 s) até 8,00 s, sem alterar o áudio. Fade-out de 0,15 s antes da cartela CTA. Whisper medium: fala completa e fiel.",
       "task_ids_anteriores": [
         "aca41cf181d3582ccba67a18abf35bca",
         "6660aca51ad37018303b543cec11ad14"
@@ -675,7 +678,8 @@
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
         "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
         "5. Mantenha o ângulo \"teste sem cartão, 100% Pix e sem fidelidade\" (remarketing). Use o MP4 final aprovado; não reative versões anteriores do VID-03. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
-      ]
+      ],
+      "headline": "Teste sem cartão e sem fidelidade"
     },
     {
       "id": "VID-04",
@@ -686,7 +690,7 @@
       "arquivo": "videos/vid-04.mp4",
       "resolucao": "1080x1920",
       "duracao_s": 11.8,
-      "tamanho_kb": 1857,
+      "tamanho_kb": 1997,
       "copy_ou_fala": "Assista seus filmes e sua série favorita sem sair de casa. No Promax Stream, tudo num só app. A partir de nove e noventa por mês. Peça seu teste grátis de 4 horas no WhatsApp!",
       "legenda_post": "Assista seus filmes e sua série favorita sem sair de casa. 🍿 No Promax Stream, tudo num só app a partir de R$ 9,90/mês no plano anual. Peça seu teste grátis de 4 horas no WhatsApp: https://wa.me/5531953480200",
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
@@ -695,7 +699,7 @@
       "creditos": 0,
       "angulo": "Narrado: cinema em casa por R$ 9,90/mês",
       "texto_principal": "Assista aos seus filmes e à sua série favorita sem sair de casa. 🍿\nNo Promax Stream, tudo fica num só app: filmes, séries, TV ao vivo e esportes.\nA partir de R$ 9,90/mês no plano anual.\nPeça seu teste grátis de 4 horas no WhatsApp! 👇",
-      "titulo_anuncio": "Cinema em casa por R$ 9,90/mês",
+      "titulo_anuncio": "Cinema em casa por R$ 9,90/mês no plano anual",
       "descricao_anuncio": "Tudo num só app · Teste grátis 4h",
       "cta_meta": "Enviar mensagem no WhatsApp",
       "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
@@ -708,7 +712,9 @@
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
         "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
         "5. Mantenha o ângulo \"cinema em casa por R$ 9,90/mês\". Não remova as legendas do vídeo, pois muita gente assiste sem som. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
-      ]
+      ],
+      "revisao": "Revisão de aparelhos (24/12/2026): dois trechos mostravam um aparelho portátil com a tela acesa (em suporte na frente da TV e segurado na mão). Remontado localmente (edge-tts + ffmpeg, 0 créditos) com a mesma narração, trocando esses trechos por cenas de Smart TV (novas cenas IMG-03 e IMG-10). Quadros conferidos: só TV.",
+      "headline": "Cinema em casa por R$ 9,90/mês no plano anual"
     },
     {
       "id": "VID-05",
@@ -718,17 +724,17 @@
       "etapa_funil": "Fundo",
       "arquivo": "videos/vid-05.mp4",
       "resolucao": "1080x1920",
-      "duracao_s": 12.83,
-      "tamanho_kb": 2111,
-      "copy_ou_fala": "Chega de pagar caro em vários apps. No Promax Stream tem esportes, séries e filmes na TV ou no celular. Cem por cento no Pix, sem cartão e sem fidelidade. Chama no WhatsApp e libere seu teste grátis!",
-      "legenda_post": "Chega de pagar caro em vários apps! 🚫💸 No Promax Stream tem esportes, séries e filmes na TV ou no celular, a partir de R$ 9,90/mês no plano anual. 100% Pix, sem cartão e sem fidelidade. Chame no WhatsApp e libere seu teste grátis: +55 31 95348-0200",
+      "duracao_s": 14.93,
+      "tamanho_kb": 2458,
+      "copy_ou_fala": "Chega de pagar caro em vários apps. Com o Promax Stream, você reúne filmes, séries, canais ao vivo e esportes em um só app na sua Smart TV ou TV Box. Teste grátis de 4 horas, sem cartão e sem fidelidade. Chama no WhatsApp.",
+      "legenda_post": "Chega de pagar caro em vários apps! 🚫💸 Com o Promax Stream, você reúne filmes, séries, canais ao vivo e esportes em um só app na sua Smart TV ou TV Box, a partir de R$ 9,90/mês no plano anual. Teste grátis de 4 horas, sem cartão e sem fidelidade. Chama no WhatsApp: +55 31 95348-0200",
       "cta": "TESTE GRÁTIS DE 4H NO WHATSAPP",
       "modelo_api": "edge-tts + Pillow + ffmpeg",
       "task_id": null,
       "creditos": 0,
       "angulo": "Narrado: chega de pagar caro em vários apps",
-      "texto_principal": "Chega de pagar caro em vários apps! 🚫💸\nNo Promax Stream tem esportes, séries e filmes na TV ou no celular, a partir de R$ 9,90/mês no plano anual.\n100% Pix, sem cartão de crédito e sem fidelidade.\nChame no WhatsApp e libere seu teste grátis de 4 horas! 👇",
-      "titulo_anuncio": "Chega de pagar caro em vários apps",
+      "texto_principal": "Chega de pagar caro em vários apps! 🚫💸\nCom o Promax Stream, você reúne filmes, séries, canais ao vivo e esportes em um só app na sua Smart TV ou TV Box.\nTeste grátis de 4 horas, sem cartão e sem fidelidade.\nChama no WhatsApp! 👇",
+      "titulo_anuncio": "Chega de pagar vários apps",
       "descricao_anuncio": "100% Pix, sem cartão e sem fidelidade",
       "cta_meta": "Enviar mensagem no WhatsApp",
       "objetivo_campanha": "Engajamento — Mensagens (WhatsApp)",
@@ -741,7 +747,9 @@
         "3. Cole o Texto principal, o Título e a Descrição exatamente como estão neste ID e escolha o botão \"Enviar mensagem no WhatsApp\".",
         "4. Em mensagem pré-preenchida, use exatamente a \"mensagem_whatsapp\" deste ID (ela identifica o anúncio de origem).",
         "5. Mantenha o ângulo \"chega de pagar caro em vários apps\" com a oferta de fundo de funil. Não remova as legendas do vídeo, pois muita gente assiste sem som. Não altere preços, a oferta do teste (4 horas grátis) nem o texto que já está na peça. Não cite marcas de terceiros, nomes de filmes/séries nem termos da seção PROIBIÇÕES do brief."
-      ]
+      ],
+      "revisao": "Revisão de aparelhos (24/12/2026): roteiro antigo prometia assistir fora da TV. Refeito localmente (edge-tts voz pt-BR-AntonioNeural + ffmpeg, 0 créditos) com o novo roteiro aprovado e só cenas de TV/sala/família. Narração e legendas queimadas conferidas.",
+      "headline": "Chega de pagar vários apps"
     }
   ],
   "orientacoes_gerais": {
