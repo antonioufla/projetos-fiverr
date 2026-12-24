@@ -14,7 +14,11 @@
   var funil = "todos";
 
   function urlArquivo(rel) {
-    return base + "/static/ads/" + rel;
+    var url = base + "/static/ads/" + rel;
+    // Versão pelo tamanho do arquivo: quando a peça é trocada, o navegador/CDN busca o arquivo novo.
+    var item = itens.find(function (it) { return it.arquivo === rel; });
+    if (item && item.tamanho_kb != null) url += "?v=" + encodeURIComponent(String(item.tamanho_kb));
+    return url;
   }
 
   function formatoDe(item) {
