@@ -160,7 +160,7 @@ h2{margin:0 0 8px;font-size:clamp(24px,6vw,38px);letter-spacing:-.035em;line-hei
 .cmp.bad{border-color:rgba(248,113,113,.25)}
 .cmp.good{border-color:rgba(34,197,94,.4);box-shadow:0 0 0 1px rgba(34,197,94,.12),var(--shadow)}
 .cmp h3{margin:0 0 8px;font-size:18px}
-.cmp .big{margin:0;font-size:28px;font-weight:800;letter-spacing:-.04em}
+.cmp .big{margin:0;font-size:26px;font-weight:800;letter-spacing:-.04em;line-height:1.15}
 .cmp.bad .big{color:#fca5a5}
 .cmp.good .big{color:var(--green)}
 .cmp ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;color:var(--muted);font-size:15px}
@@ -206,9 +206,9 @@ h2{margin:0 0 8px;font-size:clamp(24px,6vw,38px);letter-spacing:-.035em;line-hei
 .por{font-size:36px;font-weight:800;letter-spacing:-.04em;line-height:1.05}
 .por small{font-size:16px;color:var(--muted);font-weight:700;margin-left:4px}
 .pix{color:#E2E8F0;font-weight:700;font-size:15px}
-.plan-save{margin:0;color:var(--muted);font-size:13.5px;line-height:1.45}
+.plan-save{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
 .plan-save s{color:var(--muted)}
-.plan-save b{color:#7DD3FC;font-weight:800}
+.plan-save b{color:#7DD3FC;font-weight:800;white-space:nowrap}
 .eq{color:var(--green2);font-weight:800}
 .off{color:#7DD3FC;font-weight:800;font-size:14px}
 .plan .btn{width:100%;margin-top:auto}
