@@ -13,6 +13,9 @@ Página com `noindex, nofollow` (subdomínio de upsell/demo). Sem banco e sem fr
 Imagens em `app/static/img/`, servidas em `/static/` com cache.
 Kit de criativos em `/ads` (também `/ads/`): 15 imagens e 5 vídeos em `app/static/ads/`,
 com download único em `/ads/baixar-tudo.zip` (gerado na hora, sem zip duplicado no git).
+O zip inclui as peças, `legendas-e-roteiros.txt` e o Brief Blindado (`brief-promax-llm.md` e `.docx`).
+Brief formatado para LLM em `/ads/brief` (também `/ads/brief/`), com `noindex, nofollow`.
+Cada card de `/ads` mostra texto principal, título, descrição, CTA, destino e o passo a passo da peça.
 
 ## Páginas legais e rodapé
 Páginas enxutas em `/privacidade` e `/termos` (também `/privacidade.html` e `/termos.html`),
