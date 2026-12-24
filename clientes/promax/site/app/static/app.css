@@ -86,10 +86,24 @@ h1 span{display:block;white-space:nowrap}
 }
 .valor b{color:#fff;font-weight:800}
 .hero-cta{width:100%;min-height:52px;font-size:16px}
-.hero-actions{display:grid;gap:14px}
+.hero-actions{display:grid;gap:12px}
+.hero-trust{
+  display:flex;flex-wrap:wrap;align-items:center;
+  gap:6px 14px;
+  margin:2px 0 0;padding:0;list-style:none;
+  color:#D1FAE5;font-size:13px;font-weight:650;
+}
+.hero-trust li{
+  display:inline-flex;align-items:center;gap:6px;
+}
+.hero-trust li:before{
+  content:"✓";
+  color:var(--green);
+  font-weight:800;
+}
 .hero-link{
   display:inline-block;
-  margin-top:0;
+  margin-top:2px;
   justify-self:start;
   color:#D1FAE5;
   font-weight:700;
@@ -184,9 +198,17 @@ h2{margin:0 0 8px;font-size:clamp(24px,6vw,38px);letter-spacing:-.035em;line-hei
   letter-spacing:.04em;padding:5px 10px;border-radius:999px;
 }
 .plan h3{margin:8px 0 0;font-size:20px}
+.plan h3 small{
+  display:block;margin-top:2px;
+  color:var(--muted);font-size:13px;font-weight:700;letter-spacing:0;
+}
 .de{color:var(--muted);text-decoration:line-through;font-size:14px}
-.por{font-size:32px;font-weight:800;letter-spacing:-.04em}
-.por small{font-size:16px;color:var(--muted);font-weight:700;margin-right:4px}
+.por{font-size:36px;font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.por small{font-size:16px;color:var(--muted);font-weight:700;margin-left:4px}
+.pix{color:#E2E8F0;font-weight:700;font-size:15px}
+.plan-save{margin:0;color:var(--muted);font-size:13.5px;line-height:1.45}
+.plan-save s{color:var(--muted)}
+.plan-save b{color:#7DD3FC;font-weight:800}
 .eq{color:var(--green2);font-weight:800}
 .off{color:#7DD3FC;font-weight:800;font-size:14px}
 .plan .btn{width:100%;margin-top:auto}
@@ -259,8 +281,9 @@ footer strong{color:#F8FAFC}
   .hero{min-height:min(86vh,740px)}
   .hero-copy{padding:48px 0 56px}
   .hero-cta{width:auto;min-width:280px}
-  .hero-link{margin-top:0;margin-left:16px}
-  .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 0}
+  .hero-link{margin-top:2px;margin-left:0}
+  .hero-actions{display:grid;justify-items:start;gap:12px}
+  .hero-trust{font-size:14px}
   .valor{font-size:17px;max-width:46ch}
   #catalogo{padding-bottom:40px}
   #planos{padding-bottom:72px}
