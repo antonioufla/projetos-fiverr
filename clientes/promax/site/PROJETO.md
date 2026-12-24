@@ -12,5 +12,8 @@ Todos os CTAs abrem o WhatsApp +55 31 95348-0200 com mensagem pré-preenchida.
 Página com `noindex, nofollow` (subdomínio de upsell/demo). Sem banco e sem framework.
 Imagens em `app/static/img/`, servidas em `/static/` com cache.
 
-## Placeholders institucionais
-Rodapé com CNPJ, cidade, privacidade e termos marcados para troca quando o cliente aprovar.
+## Páginas legais e rodapé
+Páginas enxutas em `/privacidade` e `/termos` (também `/privacidade.html` e `/termos.html`),
+com o mesmo tema da landing e `noindex, nofollow`. Textos em `app/privacidade.html` e
+`app/termos.html`, fáceis de editar. Rodapé com dados de exemplo (razão social e CNPJ)
+para o cliente avaliar o layout antes de informar os dados oficiais.

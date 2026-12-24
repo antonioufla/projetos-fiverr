@@ -36,9 +36,25 @@ def saude():
     return {"ok": True, "versao": VERSAO}
 
 
+def _pagina(nome: str) -> HTMLResponse:
+    return HTMLResponse(_render(nome), headers={"Cache-Control": "no-cache", **NOINDEX})
+
+
 @app.api_route("/", methods=GET_HEAD, response_class=HTMLResponse)
 def inicio():
-    return HTMLResponse(_render("index.html"), headers={"Cache-Control": "no-cache", **NOINDEX})
+    return _pagina("index.html")
+
+
+@app.api_route("/privacidade", methods=GET_HEAD, response_class=HTMLResponse)
+@app.api_route("/privacidade.html", methods=GET_HEAD, response_class=HTMLResponse)
+def privacidade():
+    return _pagina("privacidade.html")
+
+
+@app.api_route("/termos", methods=GET_HEAD, response_class=HTMLResponse)
+@app.api_route("/termos.html", methods=GET_HEAD, response_class=HTMLResponse)
+def termos():
+    return _pagina("termos.html")
 
 
 @app.api_route("/robots.txt", methods=GET_HEAD, response_class=PlainTextResponse)
