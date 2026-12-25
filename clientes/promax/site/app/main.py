@@ -12,6 +12,8 @@ from fastapi import FastAPI
 from fastapi.responses import HTMLResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 
+from app.meta_pixel import injetar_pagina_publica
+
 AQUI = Path(__file__).parent
 ADS = AQUI / "static" / "ads"
 BRIEF_MD = ADS / "brief-promax-llm.md"
@@ -40,7 +42,7 @@ def _render(nome: str, extra: dict | None = None) -> str:
     if extra:
         for chave, valor in extra.items():
             html_pagina = html_pagina.replace("{{" + chave + "}}", valor)
-    return html_pagina
+    return injetar_pagina_publica(html_pagina, nome, BASE, VERSAO)
 
 
 def _manifesto() -> dict:

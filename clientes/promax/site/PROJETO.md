@@ -26,3 +26,20 @@ Privacidade, Cancelamento e reembolso (`/cancelamento`, página própria; a ânc
 `/termos#cancelamento` continua na seção 11 dos Termos) e Perguntas frequentes (`/faq`, 18 perguntas;
 a landing mostra 6 destaques). Textos baseados no documento final de 24/12/2026, sem placeholders. Abaixo dos planos, linha
 "Pagamento via Pix para MASTER-TV VIDEO CABO LTDA, sem cartão de crédito e sem fidelidade."
+
+## Pixel da Meta, eventos e cookies
+O Pixel fica desligado enquanto `META_PIXEL_ID` estiver vazio. Com o ID definido (somente dígitos),
+as páginas públicas (`/`, `/faq`, `/termos`, `/privacidade`, `/cancelamento`) carregam o snippet
+base, `PageView` e os eventos `ViewContent`, `Lead`, `InitiateCheckout` e `Contact`.
+`/ads` e `/ads/brief` não recebem o Pixel. Cliques de plano disparam `InitiateCheckout`, nunca `Purchase`.
+O aviso de cookies permite aceitar ou recusar a medição (`localStorage`); a recusa chama
+`fbq('consent', 'revoke')` e impede o carregamento nas visitas seguintes.
+
+Para ativar depois de criar o Pixel/Dataset na conta de anúncios:
+1. No servidor 133, edite `/opt/projetos-fiver/promax/site/.env.secrets` e acrescente
+   `META_PIXEL_ID=SEU_ID_AQUI` (o arquivo permanece no servidor e não vai para o Git).
+2. Reinicie o container `fiverr-promax-site` (o próximo deploy também lê `.env.secrets`).
+3. Confira no Gerenciador de Eventos da Meta, em "Testar eventos", a URL `https://promax.viralmedia.vip/`.
+
+O `Dockerfile` declara `META_PIXEL_ID` vazio por padrão. O deploy repassa o ID se ele estiver no
+ambiente ou em `projeto.env`. Sem o ID, o site segue no ar sem `fbevents.js`.

@@ -1,5 +1,7 @@
 FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+# Vazio = Pixel da Meta desligado. Defina META_PIXEL_ID no ambiente do container.
+ENV META_PIXEL_ID=""
 WORKDIR /srv
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt

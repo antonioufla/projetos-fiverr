@@ -20,6 +20,9 @@ CAMINHO=/; HOSTS=""; CANONICO=""
 CAMINHO="/${CAMINHO#/}"; CAMINHO="${CAMINHO%/}"; [ -z "$CAMINHO" ] && CAMINHO=/
 HOST="$ID.viralmedia.vip"
 VERSAO="${GITHUB_SHA:0:7}"
+# Pixel da Meta (Promax): so entra no container se o ID for numerico.
+META_PIXEL_ID="${META_PIXEL_ID:-}"
+META_PIXEL_ID="${META_PIXEL_ID//[^0-9]/}"
 
 mkdir -p "$DEST"
 find "$DEST" -mindepth 1 -maxdepth 1 ! -name 'dados' ! -name '.env.secrets' -exec rm -rf {} +
@@ -58,6 +61,7 @@ services:
       CLIENTE: "$ID"
       HOSTS: "$HOSTS"
       CANONICO: "$CANONICO"
+$( [ -n "${META_PIXEL_ID:-}" ] && printf '      META_PIXEL_ID: "%s"\n' "$META_PIXEL_ID" )
     volumes:
       - ./dados:/srv/dados
     networks: [fiverr]
