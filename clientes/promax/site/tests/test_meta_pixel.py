@@ -108,9 +108,9 @@ def test_ctas_whatsapp_marcados(monkeypatch: pytest.MonkeyPatch) -> None:
     client = _client(monkeypatch, PIXEL_ID)
     vistos: set[tuple[str, str]] = set()
     planos = {
-        "anual": ("Plano Anual", "118.80", '["anual"]'),
-        "semestral": ("Plano Semestral", "89.40", '["semestral"]'),
-        "mensal": ("Plano Mensal", "19.90", '["mensal"]'),
+        "anual": ("Plano Anual", "118.80", "anual"),
+        "semestral": ("Plano Semestral", "89.40", "semestral"),
+        "mensal": ("Plano Mensal", "19.90", "mensal"),
     }
     encontrou_planos = set()
     encontrou_lead = False
@@ -132,6 +132,8 @@ def test_ctas_whatsapp_marcados(monkeypatch: pytest.MonkeyPatch) -> None:
             vistos.add(chave)
             href = cta.get("href", "")
             texto_href = href.lower()
+            assert cta.get("target") == "_blank", (caminho, cta)
+            assert "noopener" in cta.get("rel", ""), (caminho, cta)
             if evento == "Lead":
                 encontrou_lead = True
                 assert "teste" in texto_href or "gr%c3%a1tis" in texto_href or "gratis" in texto_href
@@ -142,14 +144,13 @@ def test_ctas_whatsapp_marcados(monkeypatch: pytest.MonkeyPatch) -> None:
                 assert "assinar" not in texto_href
             if evento == "InitiateCheckout":
                 ids = cta.get("data-content-ids", "")
-                plano = ids.strip("[]\"'")
-                assert plano in planos, cta
-                nome, valor, ids_exatos = planos[plano]
+                assert ids in planos, cta
+                nome, valor, ids_exatos = planos[ids]
                 assert cta.get("data-content-name") == nome
                 assert cta.get("data-value") == valor
                 assert cta.get("data-currency") == "BRL"
                 assert ids == ids_exatos
-                encontrou_planos.add(plano)
+                encontrou_planos.add(ids)
             if "d%c3%bavidas" in texto_href or "duvida" in texto_href or "ajudar" in texto_href:
                 assert evento == "Contact", cta
             if "assinar" in texto_href:
@@ -191,6 +192,17 @@ def test_privacidade_cookies_pixel_lgpd(monkeypatch: pytest.MonkeyPatch) -> None
         assert proibido not in texto
 
 
+def test_ctas_whatsapp_nova_aba(monkeypatch: pytest.MonkeyPatch) -> None:
+    client = _client(monkeypatch, PIXEL_ID)
+    for caminho in PUBLICAS:
+        ctas = _ctas(_html(client, caminho))
+        assert ctas, f"nenhum CTA de WhatsApp em {caminho}"
+        for cta in ctas:
+            assert cta.get("target") == "_blank", (caminho, cta)
+            rel = cta.get("rel", "")
+            assert "noopener" in rel.split(), (caminho, cta)
+
+
 def test_js_eventos_obrigatorios() -> None:
     js = (ROOT / "app" / "static" / "meta-pixel.js").read_text(encoding="utf-8")
     assert "ViewContent" in js
@@ -208,6 +220,27 @@ def test_js_eventos_obrigatorios() -> None:
     home = (ROOT / "app" / "index.html").read_text(encoding="utf-8")
     assert 'id="planos"' in home
     assert "118.80" in home and "89.40" in home and "19.90" in home
+    assert 'data-content-ids="anual"' in home
+    assert 'data-content-ids="semestral"' in home
+    assert 'data-content-ids="mensal"' in home
+    assert "Assinar Anual" in home and "Assinar Semestral" in home and "Assinar Mensal" in home
+
+
+def test_viewcontent_observer_mobile_safe() -> None:
+    js = (ROOT / "app" / "static" / "meta-pixel.js").read_text(encoding="utf-8")
+    home = (ROOT / "app" / "index.html").read_text(encoding="utf-8")
+    assert 'id="planos"' in home
+    assert "<h2>Planos e preços</h2>" in home
+    assert "threshold: 0.25" not in js
+    assert "querySelector(\"h2\")" in js
+    assert "threshold: 0.01" in js
+    assert "rootMargin" in js
+    assert "0px 0px -20% 0px" in js
+    assert "getBoundingClientRect" in js
+    assert "jaVisivel" in js
+    assert "data-content-ids" in js
+    assert "content_ids" in js
+    assert "button_location" in js
 
 
 def test_pixel_id_invalido_nao_carrega(monkeypatch: pytest.MonkeyPatch) -> None:
