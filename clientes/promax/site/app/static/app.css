@@ -539,3 +539,41 @@ footer p{margin:8px 0 0}
 }
 
 .plan-feats{margin:8px auto 0;text-align:center;color:var(--muted);font-size:13px;line-height:1.5}
+
+.cookie-prefs{
+  display:inline-flex;align-items:center;
+  min-height:44px;padding:8px 0;
+  border:0;background:none;
+  color:var(--green2);font:inherit;font-weight:700;cursor:pointer;
+}
+@media (hover:hover){
+  .cookie-prefs:hover{color:#fff}
+}
+.cookie-prefs:focus-visible{color:#fff;outline:2px solid var(--green);outline-offset:2px}
+.cookie-banner{
+  position:fixed;left:0;right:0;bottom:0;z-index:45;
+  padding:12px 0 calc(12px + env(safe-area-inset-bottom));
+  background:rgba(13,21,38,.96);
+  border-top:1px solid var(--line);
+  box-shadow:0 -16px 40px -24px rgba(0,0,0,.8);
+}
+.cookie-banner[hidden]{display:none}
+.cookie-banner-inner{display:grid;gap:10px}
+.cookie-banner p{margin:0;color:#E2E8F0;font-size:13.5px;line-height:1.5}
+.cookie-banner a{color:var(--green2);font-weight:700}
+.cookie-banner-actions{display:flex;flex-wrap:wrap;gap:8px}
+.cookie-banner-actions .btn{min-height:44px}
+body.cookie-banner-aberto{padding-bottom:220px}
+body.cookie-banner-aberto .hero-copy{padding-bottom:210px}
+body.cookie-banner-aberto .wa-float{bottom:calc(210px + env(safe-area-inset-bottom))}
+@media (min-width:760px){
+  .cookie-banner-inner{
+    grid-template-columns:1fr auto;
+    align-items:center;
+    gap:12px 20px;
+  }
+  .cookie-banner-inner p:first-child{grid-column:1 / -1}
+  body.cookie-banner-aberto{padding-bottom:148px}
+  body.cookie-banner-aberto .hero-copy{padding-bottom:56px}
+  body.cookie-banner-aberto .wa-float{bottom:148px}
+}
