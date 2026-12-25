@@ -6,6 +6,7 @@
     currency: "BRL",
   };
   var viewContentEnviado = false;
+  var viewContentPendente = false;
 
   function lerConsentimento() {
     try {
@@ -27,10 +28,6 @@
 
   function medicaoRecusada() {
     return lerConsentimento() === "denied" || window.PROMAX_META_PIXEL_DISABLED === true;
-  }
-
-  function podeRastrear() {
-    return Boolean(pixelId()) && !medicaoRecusada() && typeof window.fbq === "function";
   }
 
   function carregarPixel() {
@@ -58,19 +55,44 @@
   }
 
   function rastrear(evento, params) {
-    if (!podeRastrear()) return;
+    if (!pixelId() || medicaoRecusada()) return false;
+    if (typeof window.fbq !== "function") carregarPixel();
+    if (typeof window.fbq !== "function") return false;
     window.fbq("track", evento, params || {});
+    return true;
   }
 
   function dispararViewContent() {
-    if (viewContentEnviado) return;
+    if (viewContentEnviado) return true;
+    if (!rastrear("ViewContent", VIEW_CONTENT)) {
+      viewContentPendente = true;
+      return false;
+    }
     viewContentEnviado = true;
-    rastrear("ViewContent", VIEW_CONTENT);
+    viewContentPendente = false;
+    return true;
+  }
+
+  function alvoViewContent() {
+    var secao = document.getElementById("planos");
+    if (!secao) return null;
+    return secao.querySelector("h2") || secao;
+  }
+
+  function jaVisivel(el) {
+    if (!el || !el.getBoundingClientRect) return false;
+    var rect = el.getBoundingClientRect();
+    var altura = window.innerHeight || document.documentElement.clientHeight || 0;
+    return rect.bottom > 0 && rect.top < altura && rect.width >= 0 && rect.height >= 0;
   }
 
   function observarPlanos() {
-    var alvo = document.getElementById("planos");
+    var alvo = alvoViewContent();
     if (!alvo) return;
+    if (jaVisivel(alvo)) {
+      dispararViewContent();
+      return;
+    }
     if (!("IntersectionObserver" in window)) {
       dispararViewContent();
       return;
@@ -78,13 +100,12 @@
     var io = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            dispararViewContent();
-            io.disconnect();
+          if (entry.isIntersecting || entry.intersectionRatio > 0) {
+            if (dispararViewContent()) io.disconnect();
           }
         });
       },
-      { threshold: 0.25 }
+      { threshold: 0.01, rootMargin: "0px 0px -20% 0px" }
     );
     io.observe(alvo);
   }
@@ -92,6 +113,30 @@
   function caminhoFaq() {
     var path = (window.location.pathname || "").replace(/\/+$/, "") || "/";
     return path === "/faq" || path.slice(-4) === "/faq";
+  }
+
+  function listaContentIds(bruto) {
+    var ids = (bruto || "").trim();
+    if (!ids) return [];
+    if (ids.charAt(0) === "[") {
+      try {
+        var parsed = JSON.parse(ids);
+        if (Array.isArray(parsed)) {
+          return parsed
+            .map(function (item) {
+              return String(item).trim();
+            })
+            .filter(Boolean);
+        }
+      } catch (e) {}
+    }
+    return ids
+      .replace(/^\[|\]$/g, "")
+      .split(",")
+      .map(function (item) {
+        return item.replace(/["'\s]/g, "");
+      })
+      .filter(Boolean);
   }
 
   function paramsDoBotao(el) {
@@ -118,14 +163,7 @@
       };
     }
     if (evento === "InitiateCheckout") {
-      var ids = el.getAttribute("data-content-ids") || "";
-      var lista = ids
-        .replace(/^\[|\]$/g, "")
-        .split(",")
-        .map(function (item) {
-          return item.replace(/["'\s]/g, "");
-        })
-        .filter(Boolean);
+      var lista = listaContentIds(el.getAttribute("data-content-ids") || "");
       var valor = parseFloat(el.getAttribute("data-value") || "");
       return {
         evento: "InitiateCheckout",
@@ -141,13 +179,19 @@
     return null;
   }
 
+  function elementoDoEvento(ev) {
+    var alvo = ev.target;
+    if (!alvo) return null;
+    if (alvo.nodeType !== 1) alvo = alvo.parentElement;
+    if (!alvo || !alvo.closest) return null;
+    return alvo.closest("[data-meta-event]");
+  }
+
   function ligarCliques() {
     document.addEventListener(
       "click",
       function (ev) {
-        var alvo = ev.target;
-        if (!alvo || !alvo.closest) return;
-        var el = alvo.closest("[data-meta-event]");
+        var el = elementoDoEvento(ev);
         if (!el) return;
         var dados = paramsDoBotao(el);
         if (!dados) return;
@@ -175,6 +219,12 @@
     document.body.classList.remove("cookie-banner-aberto");
   }
 
+  function iniciarMedicao() {
+    if (medicaoRecusada()) return;
+    if (caminhoFaq()) dispararViewContent();
+    else observarPlanos();
+  }
+
   function aceitar() {
     gravarConsentimento("accepted");
     window.PROMAX_META_PIXEL_DISABLED = false;
@@ -186,8 +236,7 @@
       carregarPixel();
     }
     esconderBanner();
-    if (caminhoFaq()) dispararViewContent();
-    else observarPlanos();
+    iniciarMedicao();
   }
 
   function recusar() {
@@ -219,9 +268,14 @@
   function iniciar() {
     ligarBanner();
     ligarCliques();
-    if (medicaoRecusada()) return;
-    if (caminhoFaq()) dispararViewContent();
-    else observarPlanos();
+    iniciarMedicao();
+    if (viewContentPendente) {
+      var tentativas = 0;
+      var timer = setInterval(function () {
+        tentativas += 1;
+        if (dispararViewContent() || tentativas >= 40) clearInterval(timer);
+      }, 50);
+    }
   }
 
   if (document.readyState === "loading") {
