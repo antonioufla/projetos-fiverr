@@ -21,7 +21,7 @@ Cada card de `/ads` mostra texto principal, título, descrição, CTA, destino e
 Páginas enxutas em `/privacidade` e `/termos` (também `/privacidade.html` e `/termos.html`),
 com o mesmo tema da landing e `noindex, nofollow`. Textos em `app/privacidade.html` e
 `app/termos.html`, fáceis de editar. Rodapé de todas as páginas com os dados oficiais da operadora
-(MASTER-TV VIDEO CABO LTDA, CNPJ 71.144.083/0003-00, Divinópolis/MG) e links para Termos de Uso,
+(MASTER-TV VIDEO CABO LTDA, CNPJ 71.144.083/0003-00, Rua Goiás, 1134, Centro, Divinópolis/MG) e links para Termos de Uso,
 Privacidade, Cancelamento e reembolso (`/cancelamento`, página própria; a âncora
 `/termos#cancelamento` continua na seção 11 dos Termos) e Perguntas frequentes (`/faq`, 18 perguntas;
 a landing mostra 6 destaques). Textos baseados no documento final de 24/12/2026, sem placeholders. Abaixo dos planos, linha

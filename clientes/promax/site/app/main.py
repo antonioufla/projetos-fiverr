@@ -352,12 +352,14 @@ def ads_baixar_tudo():
 
 
 @app.api_route("/privacidade", methods=GET_HEAD, response_class=HTMLResponse)
+@app.api_route("/privacidade/", methods=GET_HEAD, response_class=HTMLResponse)
 @app.api_route("/privacidade.html", methods=GET_HEAD, response_class=HTMLResponse)
 def privacidade():
     return _pagina("privacidade.html")
 
 
 @app.api_route("/termos", methods=GET_HEAD, response_class=HTMLResponse)
+@app.api_route("/termos/", methods=GET_HEAD, response_class=HTMLResponse)
 @app.api_route("/termos.html", methods=GET_HEAD, response_class=HTMLResponse)
 def termos():
     return _pagina("termos.html")
