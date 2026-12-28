@@ -21,10 +21,10 @@ Versão 1.1 · 24/12/2026 · Idioma: português do Brasil
 
 ### 1.3 O que o cliente recebe
 - **Filmes, séries, canais ao vivo, esportes e programação infantil** em **um único aplicativo**.
-- Funciona **somente em Smart TV e TV Box**, pelo **aplicativo Promax** (aplicativo próprio), com **até 3 telas simultâneas** e internet recomendada de **100 Mbps**.
+- Funciona **somente em Smart TV e TV Box**, pelo **aplicativo Promax** (aplicativo próprio), com **até 3 TVs ao mesmo tempo** e internet recomendada de **100 Mbps**.
 - **Nunca** prometa celular, tablet ou computador como tela para assistir. Celular só pode aparecer (no texto ou na imagem) para chamar no WhatsApp ou pagar no Pix, sem conteúdo de vídeo na tela.
 - **Estabilidade** na reprodução.
-- **Suporte humano pelo WhatsApp**: +55 31 95348-0200 (perfil "Atendimento"), todos os dias, das 08h às 22h (horário de Brasília). E-mail: **atendimento@viralmedia.vip**.
+- **Suporte humano pelo WhatsApp**: +55 31 95348-0200 (perfil "Atendimento"), todos os dias, das 08:00 às 22:00 (horário de Brasília). E-mail: **atendimento@viralmedia.vip**.
 - **Teste grátis de 4 horas na hora**, ativado pelo WhatsApp.
 
 ### 1.4 O que Promax Stream É
@@ -140,7 +140,7 @@ Versão 1.1 · 24/12/2026 · Idioma: português do Brasil
 ### 4.3 Tabela de objeções × resposta oficial aprovada
 | Objeção | Resposta oficial aprovada |
 |---|---|
-| "Será que funciona na minha TV?" | "O Promax Stream funciona na Smart TV e na TV Box, pelo aplicativo Promax, em até 3 telas ao mesmo tempo. Faça o teste grátis de 4 horas e veja na sua própria TV." |
+| "Será que funciona na minha TV?" | "O Promax Stream funciona na Smart TV e na TV Box, pelo aplicativo Promax, em até 3 TVs ao mesmo tempo. Faça o teste grátis de 4 horas e veja na sua própria TV." |
 | "Preciso passar cartão?" | "Não. Não pedimos cartão de crédito. O pagamento é 100% Pix." |
 | "Tem fidelidade?" | "Não tem fidelidade." |
 | "É difícil de ativar?" | "Não. É só chamar no WhatsApp, receber a liberação na hora e testar na sua Smart TV ou TV Box." |
@@ -247,7 +247,7 @@ Página do kit: `https://promax.viralmedia.vip/ads`
 ## 8. RESUMO RÁPIDO (COLA)
 - **Marca:** Promax Stream — SVA licenciado de TV e entretenimento por app, operado por provedor de internet.
 - **Conteúdo:** filmes, séries, canais ao vivo, esportes e programação infantil num só app.
-- **Aparelhos:** somente Smart TV e TV Box, pelo aplicativo Promax (até 3 telas simultâneas, internet recomendada de 100 Mbps). Nunca prometer celular, tablet ou computador como tela para assistir.
+- **Aparelhos:** somente Smart TV e TV Box, pelo aplicativo Promax (até 3 TVs ao mesmo tempo, internet recomendada de 100 Mbps). Nunca prometer celular, tablet ou computador como tela para assistir.
 - **Teste:** 4 horas grátis na hora, sem cartão, sem burocracia, sem compromisso, pelo WhatsApp +55 31 95348-0200.
 - **Planos:** Anual R$ 9,90/mês (R$ 118,80 Pix) · Semestral R$ 14,90/mês (R$ 89,40 Pix) · Mensal R$ 19,90/mês.
 - **Pilares:** 100% Pix · Sem cartão de crédito · Sem fidelidade · Teste grátis de 4 horas na hora · Sem burocracia · Quanto mais meses, maior o desconto.
