@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 from fastapi import FastAPI
-from fastapi.responses import HTMLResponse, PlainTextResponse, Response
+from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 
 from app.meta_pixel import injetar_pagina_publica
@@ -375,6 +375,22 @@ def cancelamento():
 @app.api_route("/faq/", methods=GET_HEAD, response_class=HTMLResponse)
 def faq():
     return _pagina("faq.html")
+
+
+def _redir_permanente(destino: str) -> RedirectResponse:
+    return RedirectResponse(url=f"{BASE}{destino}", status_code=301, headers=NOINDEX)
+
+
+@app.api_route("/perguntas-frequentes", methods=GET_HEAD)
+@app.api_route("/perguntas-frequentes/", methods=GET_HEAD)
+def perguntas_frequentes():
+    return _redir_permanente("/faq")
+
+
+@app.api_route("/cancelamento-e-reembolso", methods=GET_HEAD)
+@app.api_route("/cancelamento-e-reembolso/", methods=GET_HEAD)
+def cancelamento_e_reembolso():
+    return _redir_permanente("/cancelamento")
 
 
 @app.api_route("/robots.txt", methods=GET_HEAD, response_class=PlainTextResponse)
