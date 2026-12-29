@@ -98,6 +98,12 @@ def test_fatos_comerciais_home_faq_termos() -> None:
     for html in (home, faq, termos):
         assert "100 Mbps" in html
         assert "15 Mbps" not in html
+        assert "mínimo de 100 Mbps" not in html
+        assert "mínima de 100 Mbps" not in html
+        assert "velocidade mínima" not in html
+        assert "no mínimo 100 Mbps" not in html
+        baixo = html.lower()
+        assert "internet recomendada de 100 mbps" in baixo or "recomendamos internet de 100 mbps" in baixo
         assert "R$ 9,90" in html
         assert "R$ 118,80" in html
         assert "R$ 14,90" in html
@@ -136,6 +142,12 @@ def test_arquivos_do_app_sem_endereco_antigo() -> None:
         "CEP 30190-030",
         "15 Mbps",
         "08h às 22h",
+        "mínimo de 100 Mbps",
+        "mínima de 100 Mbps",
+        "velocidade mínima",
+        "no mínimo 100 Mbps",
+        "Internet mínima",
+        "internet mínima",
     ]
     for caminho in (ROOT / "app").rglob("*"):
         if not caminho.is_file():
